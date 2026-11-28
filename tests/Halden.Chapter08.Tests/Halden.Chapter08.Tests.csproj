@@ -4,5 +4,6 @@
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
     <ProjectReference Include="..\..\src\Halden.Web\Halden.Web.csproj" />
     <ProjectReference Include="..\..\src\Halden.Core\Halden.Core.csproj" />
+    <ProjectReference Include="..\..\src\Halden.TestKit\Halden.TestKit.csproj" />
   </ItemGroup>
 </Project>

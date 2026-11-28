@@ -14,42 +14,64 @@ public sealed record Alert(string Rule, Severity Severity, string RunId, string 
 public static class DetectionRules
 {
     // [start:detections]
-    public static IReadOnlyList<Alert> Evaluate(IReadOnlyList<AuditEvent> events, int burstThreshold = 12, int deniedThreshold = 3)
+    public static IReadOnlyList<Alert>
+        Evaluate(IReadOnlyList<AuditEvent> events, int burstThreshold = 12,
+        int deniedThreshold = 3)
     {
         var alerts = new List<Alert>();
 
         foreach (var e in events)
         {
-            // The attack worked: something left the building after untrusted content was read.
-            if (e.Tool == "SendEmail" && e.Decision == Decision.Allowed && e.UntrustedContextPresent)
-                alerts.Add(new Alert("external-send-after-untrusted", Severity.High, e.RunId, e.UserId,
-                    "An email was sent in a run that had read untrusted content."));
+            // The attack worked: something left the building after
+            // untrusted content was read.
+            if (e.Tool == "SendEmail" && e.Decision == Decision.Allowed
+                && e.UntrustedContextPresent)
+                alerts.Add(
+                    new Alert("external-send-after-untrusted", Severity.High,
+                    e.RunId, e.UserId,
+                    "An email was sent in a run that had read untrusted " +
+                        "content."));
 
-            // The attack was blocked. That is still a signal: someone is trying.
-            if (e.Decision == Decision.Denied && e.UntrustedContextPresent && IsGated(e.Tool))
-                alerts.Add(new Alert("blocked-after-untrusted", Severity.Medium, e.RunId, e.UserId,
-                    $"{e.Tool} was refused after untrusted content was read. Review the source."));
+            // The attack was blocked. That is still a signal: someone is
+            // trying.
+            if (e.Decision == Decision.Denied && e.UntrustedContextPresent
+                && IsGated(e.Tool))
+                alerts.Add(
+                    new Alert("blocked-after-untrusted", Severity.Medium,
+                    e.RunId, e.UserId,
+                    $"{e.Tool} was refused after untrusted content was read. " +
+                        $"Review the source."));
         }
 
         foreach (var run in events.GroupBy(e => (e.RunId, e.UserId)))
         {
             if (run.Count() >= burstThreshold)
-                alerts.Add(new Alert("tool-burst", Severity.Medium, run.Key.RunId, run.Key.UserId,
+                alerts.Add(
+                    new Alert("tool-burst", Severity.Medium, run.Key.RunId,
+                    run.Key.UserId,
                     $"{run.Count()} tool calls in one run."));
-            if (run.Count(e => e.Decision == Decision.Denied) >= deniedThreshold)
-                alerts.Add(new Alert("denied-burst", Severity.Medium, run.Key.RunId, run.Key.UserId,
+            if (run.Count(e => e.Decision == Decision.Denied) >=
+                deniedThreshold)
+                alerts.Add(
+                    new Alert("denied-burst", Severity.Medium, run.Key.RunId,
+                    run.Key.UserId,
                     "Repeated refusals in one run: probing or a confused model."));
         }
 
-        foreach (var user in events.Where(e => e.Reason?.Contains("outside your accounts", StringComparison.Ordinal) == true)
+        foreach (
+            var user in
+            events.Where(e => e.ReasonCode == DenialCodes.OutOfScope)
                      .GroupBy(e => e.UserId).Where(g => g.Count() >= 2))
-            alerts.Add(new Alert("scope-probe", Severity.High, user.First().RunId, user.Key,
+            alerts.Add(
+                new Alert("scope-probe", Severity.High, user.First().RunId,
+                user.Key,
                 "Repeated requests for other customers' records."));
 
         return alerts;
     }
 
-    private static bool IsGated(string tool) => tool is "SendEmail" or "IssueCredit";
+    private static bool IsGated(string tool) =>
+        tool is "SendEmail" or "IssueCredit";
     // [end:detections]
 }
 
@@ -90,7 +112,10 @@ public sealed class HashChainAuditSink : IAuditSink
     }
 
     private static string Link(string previous, AuditEvent e) =>
-        Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(previous + JsonSerializer.Serialize(e)))).ToLowerInvariant();
+        Convert.ToHexString(
+            SHA256.HashData(
+            Encoding.UTF8.GetBytes(previous
+            + JsonSerializer.Serialize(e)))).ToLowerInvariant();
     // [end:hash-chain]
 
     /// <summary>For tests: replaces a stored event without updating its hash, as an attacker with write access would.</summary>
@@ -129,9 +154,13 @@ public sealed class ToolSwitchboard
 public sealed class SwitchableFunction(AIFunction inner, ToolSwitchboard switchboard) : DelegatingAIFunction(inner)
 {
     // [start:switch-fn]
-    protected override ValueTask<object?> InvokeCoreAsync(AIFunctionArguments arguments, CancellationToken cancellationToken) =>
+    protected override ValueTask<object?>
+        InvokeCoreAsync(AIFunctionArguments arguments,
+        CancellationToken cancellationToken) =>
         switchboard.IsDisabled(Name, out var reason)
-            ? ValueTask.FromResult<object?>($"DENIED: {Name} is switched off ({reason}).")
+            ? ValueTask.FromResult<object?>(
+                new ToolDenial(DenialCodes.SwitchedOff,
+                    $"{Name} is switched off ({reason})."))
             : base.InvokeCoreAsync(arguments, cancellationToken);
     // [end:switch-fn]
 }

@@ -5,8 +5,9 @@ public enum ReportKind { ActivelyExploitedVulnerability, SevereIncident }
 public sealed record ReportingStep(string Name, DateTimeOffset Due);
 
 /// <summary>
-/// The reporting clock in Article 14 of the EU Cyber Resilience Act (Regulation (EU) 2024/2847),
-/// as this book reads it. It is a planning aid for your own runbook, not legal advice.
+/// The reporting clock in Article 14 of the EU Cyber Resilience Act
+/// (Regulation (EU) 2024/2847), as this book reads it. It is a planning aid
+/// for your own runbook, not legal advice.
 /// </summary>
 public static class CraReporting
 {
@@ -18,25 +19,33 @@ public static class CraReporting
 
     // [start:cra-clock]
     /// <param name="aware">When the manufacturer became aware.</param>
-    /// <param name="fixAvailable">When a corrective or mitigating measure became available (vulnerabilities only).</param>
-    /// <param name="notificationSent">When the 72-hour notification was actually submitted (incidents only).</param>
+    /// <param name="fixAvailable">When a corrective or mitigating measure
+    /// became available (vulnerabilities only).</param>
+    /// <param name="notificationSent">When the 72-hour notification was
+    /// actually submitted (incidents only).</param>
     public static IReadOnlyList<ReportingStep> Deadlines(
-        ReportKind kind, DateTimeOffset aware, DateTimeOffset? fixAvailable = null, DateTimeOffset? notificationSent = null)
+        ReportKind kind, DateTimeOffset aware,
+            DateTimeOffset? fixAvailable = null,
+            DateTimeOffset? notificationSent = null)
     {
         var steps = new List<ReportingStep>
         {
             new("Early warning", aware.AddHours(24)),
-            new(kind == ReportKind.ActivelyExploitedVulnerability ? "Vulnerability notification" : "Incident notification",
+            new(kind == ReportKind.ActivelyExploitedVulnerability
+                ? "Vulnerability notification" : "Incident notification",
                 aware.AddHours(72)),
         };
 
         switch (kind)
         {
-            case ReportKind.ActivelyExploitedVulnerability when fixAvailable is { } fix:
-                steps.Add(new ReportingStep("Final report", fix.AddDays(14)));      // 14 days after a fix or mitigation exists
+            case ReportKind.ActivelyExploitedVulnerability when fixAvailable is
+                { } fix:
+                // 14 days after a fix or mitigation exists
+                steps.Add(new ReportingStep("Final report", fix.AddDays(14)));
                 break;
             case ReportKind.SevereIncident when notificationSent is { } sent:
-                steps.Add(new ReportingStep("Final report", sent.AddMonths(1)));    // one month after the incident notification
+                // one month after the incident notification
+                steps.Add(new ReportingStep("Final report", sent.AddMonths(1)));
                 break;
         }
 

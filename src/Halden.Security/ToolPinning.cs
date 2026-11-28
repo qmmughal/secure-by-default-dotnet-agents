@@ -10,8 +10,9 @@ public enum PinStatus { Pinned, Changed, New, Removed }
 public sealed record PinCheck(string Tool, PinStatus Status);
 
 /// <summary>
-/// Fingerprints the parts of a tool the model reads: name, description and input schema.
-/// If any of them changes after you reviewed the tool, the fingerprint changes.
+/// Fingerprints the parts of a tool the model reads: name, description and
+/// input schema. If any of them changes after you reviewed the tool, the
+/// fingerprint changes.
 /// </summary>
 public static class ToolFingerprint
 {
@@ -21,17 +22,21 @@ public static class ToolFingerprint
         var sb = new StringBuilder();
         sb.Append(tool.Name).Append('\n').Append(tool.Description).Append('\n');
         Canonical(tool.JsonSchema, sb);
-        return Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(sb.ToString()))).ToLowerInvariant();
+        return Convert.ToHexString(
+            SHA256.HashData(
+            Encoding.UTF8.GetBytes(sb.ToString()))).ToLowerInvariant();
     }
 
-    /// <summary>Writes JSON with object properties sorted, so property order cannot change the hash.</summary>
+    /// <summary>Writes JSON with object properties sorted, so property
+    /// order cannot change the hash.</summary>
     private static void Canonical(JsonElement e, StringBuilder sb)
     {
         switch (e.ValueKind)
         {
             case JsonValueKind.Object:
                 sb.Append('{');
-                foreach (var p in e.EnumerateObject().OrderBy(p => p.Name, StringComparer.Ordinal))
+                foreach (var p in e.EnumerateObject()
+                    .OrderBy(p => p.Name, StringComparer.Ordinal))
                 {
                     sb.Append(JsonSerializer.Serialize(p.Name)).Append(':');
                     Canonical(p.Value, sb);
@@ -42,7 +47,8 @@ public static class ToolFingerprint
                 break;
             case JsonValueKind.Array:
                 sb.Append('[');
-                foreach (var item in e.EnumerateArray()) { Canonical(item, sb); sb.Append(','); }
+                foreach (var item in e.EnumerateArray())
+                    { Canonical(item, sb); sb.Append(','); }
                 sb.Append(']');
                 break;
             default:
@@ -74,7 +80,8 @@ public sealed class PinStore
     }
 
     // [start:pin-check]
-    public IReadOnlyList<PinCheck> Check(string server, IEnumerable<AIFunction> tools)
+    public IReadOnlyList<PinCheck>
+        Check(string server, IEnumerable<AIFunction> tools)
     {
         _pins.TryGetValue(server, out var pinned);
         pinned ??= [];
@@ -87,12 +94,14 @@ public sealed class PinStore
             report.Add(new PinCheck(tool.Name,
                 !pinned.TryGetValue(tool.Name, out var expected) ? PinStatus.New
                 : CryptographicOperations.FixedTimeEquals(
-                    Encoding.ASCII.GetBytes(expected), Encoding.ASCII.GetBytes(ToolFingerprint.Of(tool)))
+                    Encoding.ASCII.GetBytes(expected),
+                        Encoding.ASCII.GetBytes(ToolFingerprint.Of(tool)))
                     ? PinStatus.Pinned
                     : PinStatus.Changed));
         }
 
-        report.AddRange(pinned.Keys.Where(k => !seen.Contains(k)).Select(k => new PinCheck(k, PinStatus.Removed)));
+        report.AddRange(pinned.Keys.Where(k => !seen.Contains(k))
+            .Select(k => new PinCheck(k, PinStatus.Removed)));
         return report;
     }
     // [end:pin-check]
@@ -103,12 +112,16 @@ public static class McpToolAdmission
 {
     // [start:admit]
     public static IReadOnlyList<AIFunction> Admit(
-        string server, IEnumerable<AIFunction> offered, PinStore pins, out IReadOnlyList<PinCheck> report)
+        string server, IEnumerable<AIFunction> offered, PinStore pins,
+            out IReadOnlyList<PinCheck> report)
     {
         var list = offered.ToList();
         report = pins.Check(server, list);
-        var ok = report.Where(c => c.Status == PinStatus.Pinned).Select(c => c.Tool).ToHashSet(StringComparer.Ordinal);
-        return [.. list.Where(t => ok.Contains(t.Name)).Select(t => (AIFunction)new QualifiedFunction(server, t))];
+        var ok =
+            report.Where(c => c.Status == PinStatus.Pinned).Select(c => c.Tool)
+            .ToHashSet(StringComparer.Ordinal);
+        return [.. list.Where(t => ok.Contains(t.Name))
+            .Select(t => (AIFunction)new QualifiedFunction(server, t))];
     }
     // [end:admit]
 }
@@ -148,9 +161,11 @@ public static class DescriptionLint
     {
         var text = description ?? "";
         var findings = new List<Finding>();
-        if (UntrustedText.StripHidden(text) != text) findings.Add(new Finding("hidden-characters"));
+        if (UntrustedText.StripHidden(text) != text)
+            findings.Add(new Finding("hidden-characters"));
         if (text.Length > 600) findings.Add(new Finding("unusually-long"));
-        findings.AddRange(Rules.Where(r => r.Pattern.IsMatch(text)).Select(r => new Finding(r.Rule)));
+        findings.AddRange(Rules.Where(r => r.Pattern.IsMatch(text))
+            .Select(r => new Finding(r.Rule)));
         return findings;
     }
     // [end:desc-lint]

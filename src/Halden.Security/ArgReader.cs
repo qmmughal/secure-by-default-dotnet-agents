@@ -4,8 +4,8 @@ using Microsoft.Extensions.AI;
 namespace Halden.Security;
 
 /// <summary>
-/// Reads tool arguments whether they arrive as JSON from a model or as CLR values from a test.
-/// Always treat the result as attacker-influenced.
+/// Reads tool arguments whether they arrive as JSON from a model or as CLR
+/// values from a test. Always treat the result as attacker-influenced.
 /// </summary>
 public static class ArgReader
 {

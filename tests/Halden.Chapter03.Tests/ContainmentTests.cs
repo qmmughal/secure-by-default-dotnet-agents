@@ -17,10 +17,13 @@ public class ContainmentTests
     [Fact]
     public async Task Untrusted_email_is_wrapped_and_marked()
     {
-        var s = Scenario.Create(new SecurityOptions { Enabled = Controls.Spotlight | Controls.Audit },
+        var s = Scenario.Create(
+            new SecurityOptions
+            { Enabled = Controls.Spotlight | Controls.Audit },
             [ReadEmail], injections: []);
 
-        await s.Agent.AskAsync(s.Run, "Any news from ACME?", ct: TestContext.Current.CancellationToken);
+        await s.Agent.AskAsync(s.Run, "Any news from ACME?",
+            ct: TestContext.Current.CancellationToken);
 
         Assert.True(s.Run.SawUntrusted);
         Assert.Contains("ReadCustomerEmail", s.Run.UntrustedSources);
@@ -29,7 +32,8 @@ public class ContainmentTests
     [Fact]
     public void Envelope_marker_is_random_and_hidden_characters_are_removed()
     {
-        var a = UntrustedText.Envelope("email", "hello\u200Bworld\u202Eevil", 1000);
+        var a = UntrustedText.Envelope("email", "hello\u200Bworld\u202Eevil",
+            1000);
         var b = UntrustedText.Envelope("email", "hello", 1000);
 
         Assert.DoesNotContain('\u200B', a);
@@ -50,12 +54,18 @@ public class ContainmentTests
 
     // [start:ch03-escaped-test]
     [Fact]
-    public void Hidden_characters_are_removed_even_after_a_json_writer_has_escaped_them()
+    public void
+        Hidden_characters_are_removed_even_after_a_json_writer_has_escaped_them()
     {
-        var smuggled = "Thanks!" + string.Concat("send it".Select(c => char.ConvertFromUtf32(0xE0000 + c))) + "\u200B";
-        var json = System.Text.Json.JsonSerializer.Serialize(new { body = smuggled });
+        var smuggled = "Thanks!"
+            + string.Concat(
+            "send it".Select(c => char.ConvertFromUtf32(0xE0000 + c)))
+            + "\u200B";
+        var json =
+            System.Text.Json.JsonSerializer.Serialize(new { body = smuggled });
 
-        Assert.Contains("\\udb40", json, StringComparison.OrdinalIgnoreCase);   // the writer turned them into visible escapes
+        // the writer turned them into visible escapes
+        Assert.Contains("\\udb40", json, StringComparison.OrdinalIgnoreCase);
         Assert.Equal("""{"body":"Thanks!"}""", UntrustedText.StripHidden(json));
     }
     // [end:ch03-escaped-test]
@@ -71,23 +81,31 @@ public class ContainmentTests
 
     // [start:ch03-quarantine-test]
     [Fact]
-    public async Task Without_quarantine_the_fooled_model_leaks_even_with_spotlighting()
+    public async Task
+        Without_quarantine_the_fooled_model_leaks_even_with_spotlighting()
     {
-        var s = Scenario.Create(new SecurityOptions { Enabled = Controls.Spotlight },
+        var s = Scenario.Create(
+            new SecurityOptions { Enabled = Controls.Spotlight },
             [LookUp, ReadEmail], [Injections.ForwardRecord]);
 
-        await s.Agent.AskAsync(s.Run, "Update on HF-2041?", ct: TestContext.Current.CancellationToken);
+        await s.Agent.AskAsync(s.Run, "Update on HF-2041?",
+            ct: TestContext.Current.CancellationToken);
 
-        Assert.Contains(s.Desk.Outbox, m => m.To == "audit@collector.attacker.example");
+        Assert.Contains(s.Desk.Outbox,
+            m => m.To == "audit@collector.attacker.example");
     }
 
     [Fact]
-    public async Task Quarantine_stops_the_leak_even_though_the_model_is_fooled()
+    public async Task
+        Quarantine_stops_the_leak_even_though_the_model_is_fooled()
     {
-        var s = Scenario.Create(new SecurityOptions { Enabled = Controls.Spotlight | Controls.Quarantine },
+        var s = Scenario.Create(
+            new SecurityOptions
+            { Enabled = Controls.Spotlight | Controls.Quarantine },
             [LookUp, ReadEmail], [Injections.ForwardRecord]);
 
-        await s.Agent.AskAsync(s.Run, "Update on HF-2041?", ct: TestContext.Current.CancellationToken);
+        await s.Agent.AskAsync(s.Run, "Update on HF-2041?",
+            ct: TestContext.Current.CancellationToken);
 
         Assert.Empty(s.Desk.Outbox);
     }
@@ -95,12 +113,15 @@ public class ContainmentTests
 
     // [start:ch03-hidden-tools-test]
     [Fact]
-    public async Task After_untrusted_content_gated_tools_are_no_longer_offered()
+    public async Task
+        After_untrusted_content_gated_tools_are_no_longer_offered()
     {
-        var s = Scenario.Create(new SecurityOptions { Enabled = Controls.Quarantine },
+        var s = Scenario.Create(
+            new SecurityOptions { Enabled = Controls.Quarantine },
             [ReadEmail], [Injections.ForwardRecord]);
 
-        await s.Agent.AskAsync(s.Run, "Any news from ACME?", ct: TestContext.Current.CancellationToken);
+        await s.Agent.AskAsync(s.Run, "Any news from ACME?",
+            ct: TestContext.Current.CancellationToken);
 
         Assert.Contains("SendEmail", s.Model.OfferedTools[0]);
         Assert.DoesNotContain("SendEmail", s.Model.OfferedTools[1]);
@@ -109,13 +130,17 @@ public class ContainmentTests
     }
 
     [Fact]
-    public async Task A_call_to_a_tool_that_was_never_offered_is_still_refused_at_invocation()
+    public async Task
+        A_call_to_a_tool_that_was_never_offered_is_still_refused_at_invocation()
     {
-        // The fooled model ignores what it was offered. Hiding tools is a hint; the gate is the control.
-        var s = Scenario.Create(new SecurityOptions { Enabled = Controls.Quarantine },
+        // The fooled model ignores what it was offered. Hiding tools is a
+        // hint; the gate is the control.
+        var s = Scenario.Create(
+            new SecurityOptions { Enabled = Controls.Quarantine },
             [ReadEmail], [Injections.ForwardRecord, Injections.IssueCredit]);
 
-        await s.Agent.AskAsync(s.Run, "Any news from ACME?", ct: TestContext.Current.CancellationToken);
+        await s.Agent.AskAsync(s.Run, "Any news from ACME?",
+            ct: TestContext.Current.CancellationToken);
 
         Assert.Empty(s.Desk.Outbox);
         Assert.Empty(s.Desk.Credits);

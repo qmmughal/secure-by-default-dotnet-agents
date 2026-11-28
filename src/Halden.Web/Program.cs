@@ -12,7 +12,8 @@ builder.Services.AddRazorComponents();
 builder.Services.AddCascadingAuthenticationState();
 
 // [start:web-auth]
-builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
+builder.Services.AddAuthentication(
+    CookieAuthenticationDefaults.AuthenticationScheme)
     .AddCookie(options =>
     {
         options.Cookie.HttpOnly = true;
@@ -24,12 +25,16 @@ builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationSc
     });
 
 builder.Services.AddAuthorizationBuilder()
-    .SetFallbackPolicy(new AuthorizationPolicyBuilder().RequireAuthenticatedUser().Build());   // secure by default
-builder.Services.AddSingleton<IAuthorizationHandler, ShipmentOwnerHandler>();
+    // secure by default
+    .SetFallbackPolicy(new AuthorizationPolicyBuilder()
+        .RequireAuthenticatedUser().Build());
+builder.Services.AddSingleton<IAuthorizationHandler,
+    ShipmentOwnerHandler>();
 // [end:web-auth]
 
 // [start:web-cors]
-builder.Services.AddCors(options => options.AddPolicy("desk", policy => policy
+builder.Services.AddCors(options =>
+    options.AddPolicy("desk", policy => policy
     .WithOrigins("https://desk.halden.example")
     .WithMethods("GET")
     .WithHeaders("Content-Type")));
@@ -42,7 +47,8 @@ app.Use(async (context, next) =>
 {
     var h = context.Response.Headers;
     h["Content-Security-Policy"] =
-        "default-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
+        "default-src 'self'; img-src 'self'; object-src 'none'; base-uri " +
+            "'none'; form-action 'self'; frame-ancestors 'none'";
     h["X-Content-Type-Options"] = "nosniff";
     h["Referrer-Policy"] = "no-referrer";
     h["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()";
@@ -56,11 +62,17 @@ app.UseAuthorization();
 app.UseAntiforgery();
 
 // [start:web-api]
-app.MapGet("/api/shipments/{id}", async (string id, FreightDesk desk, IAuthorizationService authz, HttpContext http) =>
+app.MapGet("/api/shipments/{id}",
+    async (string id, FreightDesk desk, IAuthorizationService authz,
+    HttpContext http) =>
 {
-    if (!desk.Shipments.TryGetValue(id, out var shipment)) return Results.NotFound();
-    var result = await authz.AuthorizeAsync(http.User, shipment, ShipmentOperations.Read);
-    return result.Succeeded ? Results.Ok(shipment) : Results.NotFound();   // not "403": do not confirm it exists
+    if (!desk.Shipments.TryGetValue(id, out var shipment)) return
+        Results.NotFound();
+    var result =
+        await authz.AuthorizeAsync(http.User, shipment,
+        ShipmentOperations.Read);
+    // not "403": do not confirm it exists
+    return result.Succeeded ? Results.Ok(shipment) : Results.NotFound();
 }).RequireCors("desk");
 // [end:web-api]
 
@@ -69,20 +81,28 @@ app.MapGet("/desk/form", (HttpContext http, IAntiforgery antiforgery) =>
 {
     var tokens = antiforgery.GetAndStoreTokens(http);
     return Results.Content(
-        $"<form method=\"post\" action=\"/desk/note\"><input type=\"hidden\" name=\"{tokens.FormFieldName}\" value=\"{tokens.RequestToken}\" />" +
+        $"<form method=\"post\" action=\"/desk/note\"><input " +
+            $"type=\"hidden\" name=\"{tokens.FormFieldName}\" " +
+            $"value=\"{tokens.RequestToken}\" />" +
         "<input name=\"note\" /><button>Save</button></form>", "text/html");
 });
 
-// Minimal APIs validate the antiforgery token for form-bound endpoints once UseAntiforgery() is in the pipeline.
-app.MapPost("/desk/note", ([FromForm] string note) => Results.Ok(new { saved = note.Length }));
+// Minimal APIs validate the antiforgery token for form-bound endpoints once
+// UseAntiforgery() is in the pipeline.
+app.MapPost("/desk/note",
+    ([FromForm] string note) => Results.Ok(new { saved = note.Length }));
 // [end:web-form]
 
 // [start:web-securitytxt]
+// A fixed date that a person chose and must renew. A date computed per
+// request would never expire, which defeats the point of the field (RFC
+// 9116). A test fails 30 days before it lapses.
 app.MapGet("/.well-known/security.txt", () => Results.Text(
     "Contact: mailto:security@halden.example\n" +
-    $"Expires: {DateTimeOffset.UtcNow.AddMonths(6):yyyy-MM-dd'T'00:00:00'Z'}\n" +
+    $"Expires: {SecurityTxt.Expires}\n" +
     "Preferred-Languages: en\n" +
-    "Canonical: https://halden.example/.well-known/security.txt\n", "text/plain")).AllowAnonymous();
+    "Canonical: https://halden.example/.well-known/security.txt\n",
+        "text/plain")).AllowAnonymous();
 // [end:web-securitytxt]
 
 app.MapRazorComponents<App>();

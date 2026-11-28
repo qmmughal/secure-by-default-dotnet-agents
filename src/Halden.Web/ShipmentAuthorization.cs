@@ -14,11 +14,14 @@ public sealed class ShipmentOwnerHandler : AuthorizationHandler<OperationAuthori
 {
     // [start:owner-handler]
     protected override Task HandleRequirementAsync(
-        AuthorizationHandlerContext context, OperationAuthorizationRequirement requirement, Shipment shipment)
+        AuthorizationHandlerContext context,
+            OperationAuthorizationRequirement requirement, Shipment shipment)
     {
         var accounts = context.User.FindAll("accounts")
-            .SelectMany(c => c.Value.Split(' ', StringSplitOptions.RemoveEmptyEntries));
-        if (accounts.Contains(shipment.CustomerId, StringComparer.OrdinalIgnoreCase))
+            .SelectMany(c =>
+                c.Value.Split(' ', StringSplitOptions.RemoveEmptyEntries));
+        if (accounts.Contains(shipment.CustomerId,
+            StringComparer.OrdinalIgnoreCase))
             context.Succeed(requirement);
         return Task.CompletedTask;
     }

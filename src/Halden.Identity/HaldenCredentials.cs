@@ -7,8 +7,9 @@ public static class HaldenCredentials
 {
     // [start:credentials]
     /// <summary>
-    /// Production: the platform-issued managed identity, so there is no secret to leak or rotate.
-    /// Development: the developer's own signed-in Azure CLI identity, never a shared key in a file.
+    /// Production: the platform-issued managed identity, so there is no
+    /// secret to leak or rotate. Development: the developer's own signed-in
+    /// Azure CLI identity, never a shared key in a file.
     /// </summary>
     public static TokenCredential ForEnvironment(bool isProduction) =>
         isProduction

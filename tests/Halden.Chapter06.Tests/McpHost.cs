@@ -19,8 +19,14 @@ public sealed class McpHost : WebApplicationFactory<Program>
     public const string Issuer = "https://login.halden.example";
 
     private readonly int _permitLimit;
+    private readonly SecurityKey? _extraKey;
 
-    public McpHost(int permitLimit = 1000) => _permitLimit = permitLimit;
+    /// <param name="extraTrustedKey">An extra key the server will trust, to isolate one validation rule.</param>
+    public McpHost(int permitLimit = 1000, SecurityKey? extraTrustedKey = null)
+    {
+        _permitLimit = permitLimit;
+        _extraKey = extraTrustedKey;
+    }
 
     public RsaSecurityKey SigningKey { get; } = new(RSA.Create(2048)) { KeyId = "test-key-1" };
 
@@ -34,6 +40,7 @@ public sealed class McpHost : WebApplicationFactory<Program>
             {
                 var configuration = new OpenIdConnectConfiguration { Issuer = Issuer };
                 configuration.SigningKeys.Add(SigningKey);
+                if (_extraKey is not null) configuration.SigningKeys.Add(_extraKey);
                 // Replace the metadata fetcher (built from Authority) so tests never touch the network.
                 options.ConfigurationManager = new StaticConfigurationManager<OpenIdConnectConfiguration>(configuration);
             }));
@@ -41,8 +48,10 @@ public sealed class McpHost : WebApplicationFactory<Program>
 
     // [start:mcp-test-token]
     public string Token(
-        string subject = "priya", string scope = "halden.shipments.read", string accounts = "ACME-114",
-        string audience = Resource, string issuer = Issuer, TimeSpan? lifetime = null, SecurityKey? key = null,
+        string subject = "priya", string scope = "halden.shipments.read",
+            string accounts = "ACME-114",
+        string audience = Resource, string issuer = Issuer,
+            TimeSpan? lifetime = null, SecurityKey? key = null,
         string algorithm = SecurityAlgorithms.RsaSha256)
     {
         var now = DateTime.UtcNow;
@@ -53,8 +62,11 @@ public sealed class McpHost : WebApplicationFactory<Program>
             NotBefore = now.AddMinutes(-10),
             IssuedAt = now.AddMinutes(-10),
             Expires = now.Add(lifetime ?? TimeSpan.FromMinutes(5)),
-            Claims = new Dictionary<string, object> { ["sub"] = subject, ["scp"] = scope, ["accounts"] = accounts },
-            SigningCredentials = new SigningCredentials(key ?? SigningKey, algorithm),
+            Claims = new Dictionary<string,
+                object> { ["sub"] = subject, ["scp"] = scope,
+                ["accounts"] = accounts },
+            SigningCredentials =
+                new SigningCredentials(key ?? SigningKey, algorithm),
         };
         return new JsonWebTokenHandler().CreateToken(descriptor);
     }

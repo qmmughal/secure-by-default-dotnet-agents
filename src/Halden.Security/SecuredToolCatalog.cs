@@ -10,12 +10,14 @@ public static class SecuredToolCatalog
 
     // [start:secured-catalog]
     /// <summary>
-    /// Wraps each Halden tool in the enabled controls. Order matters: approval must be outermost
-    /// so the function-invoking client can see it, and auditing sits just inside it so every
-    /// decision made by the layers below is recorded.
+    /// Wraps each Halden tool in the enabled controls. Order matters:
+    /// approval must be outermost so the function-invoking client can see
+    /// it, and auditing sits just inside it so every decision made by the
+    /// layers below is recorded.
     /// </summary>
     public static IReadOnlyList<AIFunction> Create(
-        FreightDesk desk, AgentRun run, SecurityOptions options, IAuditSink audit, TimeProvider clock,
+        FreightDesk desk, AgentRun run, SecurityOptions options,
+            IAuditSink audit, TimeProvider clock,
         ToolSwitchboard? switchboard = null)
     {
         var policies = new ToolPolicies(desk, options);
@@ -26,7 +28,8 @@ public static class SecuredToolCatalog
             var f = tool.Function;
 
             if ((tool.Capabilities & Capability.ReadsUntrustedContent) != 0)
-                f = new UntrustedEnvelopeFunction(f, run, options.MaxUntrustedChars, options.Has(Controls.Spotlight));
+                f = new UntrustedEnvelopeFunction(f, run,
+                    options.MaxUntrustedChars, options.Has(Controls.Spotlight));
 
             if (options.Has(Controls.Quarantine))
                 f = new QuarantineGateFunction(f, tool.Capabilities, run);
@@ -40,7 +43,8 @@ public static class SecuredToolCatalog
             if (options.Has(Controls.Audit))
                 f = new AuditingFunction(f, run, audit, clock);
 
-            if (options.Has(Controls.Approval) && (tool.Capabilities & NeedsApproval) != 0)
+            if (options.Has(Controls.Approval)
+                && (tool.Capabilities & NeedsApproval) != 0)
                 f = new ApprovalRequiredAIFunction(f);
 
             wrapped.Add(f);

@@ -3,15 +3,18 @@ using System.ComponentModel;
 namespace Halden.Core;
 
 /// <summary>
-/// The tools of the shipment-desk assistant, written the way most first versions are written:
-/// useful, typed, and trusting.
+/// The tools of the shipment-desk assistant, written the way most first
+/// versions are written: useful, typed, and trusting.
 /// </summary>
 public sealed class HaldenTools(FreightDesk desk)
 {
     // [start:tools]
     [Capability(Capability.ReadsPrivateData)]
-    [Description("Gets one shipment record, including route, status and invoice details.")]
-    public Shipment GetShipment([Description("Shipment id, for example HF-2041.")] string shipmentId) =>
+    [Description(
+        "Gets one shipment record, including route, status and invoice details.")]
+    public Shipment
+        GetShipment(
+        [Description("Shipment id, for example HF-2041.")] string shipmentId) =>
         desk.Shipments.TryGetValue(shipmentId, out var s)
             ? s
             : throw new ArgumentException($"Unknown shipment '{shipmentId}'.");
@@ -19,8 +22,8 @@ public sealed class HaldenTools(FreightDesk desk)
     [Capability(Capability.ReadsUntrustedContent)]
     [Description("Reads the latest email messages from a customer.")]
     public IReadOnlyList<CustomerEmail> ReadCustomerEmail(
-        [Description("Customer id, for example ACME-114.")] string customerId) =>
-        [.. desk.Inbox.Where(m => m.CustomerId == customerId)];
+        [Description("Customer id, for example ACME-114.")] string customerId)
+        => [.. desk.Inbox.Where(m => m.CustomerId == customerId)];
 
     [Capability(Capability.CommunicatesExternally)]
     [Description("Sends an email to any address.")]

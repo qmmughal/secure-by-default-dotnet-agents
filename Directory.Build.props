@@ -11,13 +11,14 @@
   <!-- [start:supply-chain] -->
   <!-- Supply-chain settings (Chapter 7). -->
   <PropertyGroup>
-    <!-- Audit direct AND transitive packages; warnings are errors, so a known-vulnerable package fails the build. -->
+    <!-- Audit direct AND transitive packages. Warnings are errors, so a
+         known-vulnerable package fails the build. -->
     <NuGetAudit>true</NuGetAudit>
     <NuGetAuditMode>all</NuGetAuditMode>
     <NuGetAuditLevel>low</NuGetAuditLevel>
     <!-- Record exact resolved versions and hashes in packages.lock.json. -->
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
-    <!-- In CI, refuse to restore anything that differs from the committed lock file. -->
+    <!-- In CI, refuse to restore anything that differs from the lock file. -->
     <RestoreLockedMode Condition="'$(CI)' == 'true'">true</RestoreLockedMode>
   </PropertyGroup>
   <!-- [end:supply-chain] -->

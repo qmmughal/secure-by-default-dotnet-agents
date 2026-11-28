@@ -3,8 +3,9 @@ using System.Text.RegularExpressions;
 namespace Halden.Security;
 
 /// <summary>
-/// Finds strings that look like credentials. Run it over system prompts, tool descriptions and
-/// fixtures in CI. It is a tripwire, not a guarantee: pair it with a real secret scanner on the repo.
+/// Finds strings that look like credentials. Run it over system prompts,
+/// tool descriptions and fixtures in CI. It is a tripwire, not a guarantee:
+/// pair it with a real secret scanner on the repo.
 /// </summary>
 public static partial class SecretScanner
 {
@@ -19,7 +20,9 @@ public static partial class SecretScanner
             foreach (Match m in regex.Matches(text))
             {
                 var v = m.Value;
-                findings.Add(new Finding(kind, v.Length <= 8 ? "***" : v[..4] + "…" + v[^2..]));
+                findings.Add(
+                    new Finding(kind,
+                    v.Length <= 8 ? "***" : v[..4] + "…" + v[^2..]));
             }
         }
 
@@ -42,7 +45,8 @@ public static partial class SecretScanner
     [GeneratedRegex(@"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----")]
     private static partial Regex PrivateKey();
 
-    [GeneratedRegex(@"\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\b")]
+    [GeneratedRegex(
+        @"\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\b")]
     private static partial Regex Jwt();
 
     [GeneratedRegex(@"\bBearer\s+[A-Za-z0-9._~+/=-]{20,}")]

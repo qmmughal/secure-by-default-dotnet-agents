@@ -247,6 +247,14 @@
           "Microsoft.Extensions.Compliance.Redaction": "[10.11.1, )"
         }
       },
+      "halden.testkit": {
+        "type": "Project",
+        "dependencies": {
+          "Halden.Core": "[1.0.0, )",
+          "Halden.Security": "[1.0.0, )",
+          "Microsoft.Extensions.AI": "[10.11.1, )"
+        }
+      },
       "halden.web": {
         "type": "Project",
         "dependencies": {

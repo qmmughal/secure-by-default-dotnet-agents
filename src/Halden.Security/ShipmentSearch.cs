@@ -5,8 +5,9 @@ namespace Halden.Security;
 public sealed record ShipmentRow(string Id, string CustomerId, string Route, string Status);
 
 /// <summary>
-/// A search backend the agent's tool might call. The model chooses the arguments, so they are
-/// attacker-influenced. Values are bound as parameters. Identifiers cannot be, so they are allow-listed.
+/// A search backend the agent's tool might call. The model chooses the
+/// arguments, so they are attacker-influenced. Values are bound as
+/// parameters. Identifiers cannot be, so they are allow-listed.
 /// </summary>
 public sealed class ShipmentSearch : IDisposable
 {
@@ -36,26 +37,34 @@ public sealed class ShipmentSearch : IDisposable
     }
 
     // [start:sql-safe]
-    public IReadOnlyList<ShipmentRow> Search(string customerId, string term, string orderBy = "id")
+    public IReadOnlyList<ShipmentRow>
+        Search(string customerId, string term, string orderBy = "id")
     {
         if (!SortColumns.TryGetValue(orderBy, out var column))
-            throw new ArgumentException("Unsupported sort column.", nameof(orderBy));
+            throw new
+                ArgumentException("Unsupported sort column.", nameof(orderBy));
 
         using var cmd = _db.CreateCommand();
-        // Identifiers cannot be parameters: the column comes from the allow-list, never from the caller.
-        cmd.CommandText = $"SELECT id, customer_id, route, status FROM shipments " +
-                          $"WHERE customer_id = $customer AND route LIKE $term ESCAPE '\\' ORDER BY {column}";
+        // Identifiers cannot be parameters: the column comes from the
+        // allow-list, never from the caller.
+        cmd.CommandText =
+            $"SELECT id, customer_id, route, status FROM shipments " +
+                          $"WHERE customer_id = $customer AND route LIKE " +
+                              $"$term ESCAPE '\\' ORDER BY {column}";
         cmd.Parameters.AddWithValue("$customer", customerId);
         cmd.Parameters.AddWithValue("$term", "%" + EscapeLike(term) + "%");
 
         var rows = new List<ShipmentRow>();
         using var reader = cmd.ExecuteReader();
         while (reader.Read())
-            rows.Add(new ShipmentRow(reader.GetString(0), reader.GetString(1), reader.GetString(2), reader.GetString(3)));
+            rows.Add(
+                new ShipmentRow(reader.GetString(0), reader.GetString(1),
+                reader.GetString(2), reader.GetString(3)));
         return rows;
     }
 
-    private static string EscapeLike(string s) => s.Replace("\\", "\\\\").Replace("%", "\\%").Replace("_", "\\_");
+    private static string EscapeLike(string s) =>
+        s.Replace("\\", "\\\\").Replace("%", "\\%").Replace("_", "\\_");
     // [end:sql-safe]
 
     public IReadOnlyList<ShipmentRow> UnsafeSearchForDemonstration(string customerId, string term)

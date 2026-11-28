@@ -18,10 +18,15 @@ public sealed class TestAuthHandler(
 
     protected override Task<AuthenticateResult> HandleAuthenticateAsync()
     {
-        if (!Request.Headers.TryGetValue("X-Test-User", out var header))
+        // Also accepts "Authorization: Bearer test:name|ACCOUNTS", the shape the fake exchanger mints.
+        var bearer = Request.Headers.Authorization.ToString();
+        var value = bearer.StartsWith("Bearer test:", StringComparison.Ordinal)
+            ? bearer["Bearer test:".Length..]
+            : Request.Headers.TryGetValue("X-Test-User", out var header) ? header.ToString() : null;
+        if (value is null)
             return Task.FromResult(AuthenticateResult.NoResult());
 
-        var parts = header.ToString().Split('|');
+        var parts = value.Split('|');
         var identity = new ClaimsIdentity([new Claim(ClaimTypes.Name, parts[0]), new Claim("accounts", parts[1])], SchemeName);
         return Task.FromResult(AuthenticateResult.Success(new AuthenticationTicket(new ClaimsPrincipal(identity), SchemeName)));
     }

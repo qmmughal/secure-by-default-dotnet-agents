@@ -25,17 +25,19 @@ jobs:
         with:
           global-json-file: global.json
 
-      # Fails if packages.lock.json does not match what would be resolved today.
+      # Fails if packages.lock.json differs from what resolves today.
       - name: Restore (locked mode)
         run: dotnet restore SecureByDefault.slnx --locked-mode
 
       # NuGetAudit already turns known-vulnerable packages into build errors.
-      # This step also prints the full list, including transitive packages, into the job log.
+      # This step also prints the full list, transitive packages included.
       - name: List vulnerable packages
         run: |
-          dotnet list SecureByDefault.slnx package --vulnerable --include-transitive 2>&1 | tee vulnerable.txt
-          if grep -q "has the following vulnerable packages" vulnerable.txt; then exit 1; fi
+          dotnet list SecureByDefault.slnx package \
+            --vulnerable --include-transitive 2>&1 | tee vulnerable.txt
+          if grep -q "has the following vulnerable packages" vulnerable.txt
+          then exit 1; fi
 
-      # Includes the red-team suite and the release gate (tests/Halden.Chapter12.Tests).
+      # Includes the red-team suite and the release gate (Chapter 12).
       - name: Build and test
         run: dotnet test --solution SecureByDefault.slnx --no-restore

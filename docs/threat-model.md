@@ -1,6 +1,6 @@
 # Threat model: Halden shipment-desk assistant
 
-Last reviewed: 2026-11-28
+Last reviewed: 2026-11-28 (T15 to T20 added the same day)
 Owner: Security champion, Halden Freight (fictional)
 
 ## What we are defending
@@ -49,6 +49,12 @@ No single tool holds all three legs of the lethal trifecta. The agent as a whole
 | T12 | A model-chosen search term rewrites a SQL query | T, I | LLM10, MCP05 | Parameters and an allow-listed sort column | `Concatenated_sql_is_injectable_and_parameterised_sql_is_not` |
 | T13 | A model-chosen path escapes the reports folder | I | MCP05, ASI05 | Canonicalise, resolve links, compare with the root | `Paths_inside_the_root_resolve_and_paths_outside_do_not` |
 | T14 | A package with a known vulnerability or a floating version ships | T | LLM04, ASI04, MCP04 | Central pinning, lock files, NuGetAudit as errors | `Package_versions_are_pinned_centrally_with_no_floating_ranges` |
+| T15 | A streaming call skips the budget, the kill switch and the quarantine hint | D, E | LLM06, ASI08 | Every chat-client layer guards the streaming method too | `The_budget_also_stops_a_streaming_run` |
+| T16 | Anonymous requests flood the MCP server | D | LLM06 | Rate limiter ahead of authorization | `Anonymous_floods_are_rate_limited_too` |
+| T17 | An instruction saved to memory returns in a later session | T, E | LLM09, ASI06 | Memory keeps the untrusted label and re-applies it on recall | `A_memory_written_after_reading_untrusted_content_taints_the_run_that_recalls_it` |
+| T18 | One user's memory is recalled into another user's run | I | LLM09, ASI06, MCP10 | Memory is keyed by owner | `Clean_memories_do_not_taint_and_nobody_recalls_another_users_memory` |
+| T19 | A forged, redirected or replayed message from another agent | S, T | ASI07 | Signed, addressed, short-lived messages, still treated as untrusted | `Tampered_misaddressed_and_expired_messages_are_rejected` |
+| T20 | A package from a look-alike or tampered source is restored | T | LLM04, ASI04 | Signature validation required; nuget.org as the only trusted repository | `Nuget_config_requires_packages_signed_by_a_trusted_repository` |
 
 <!-- [end:threat-table] -->
 

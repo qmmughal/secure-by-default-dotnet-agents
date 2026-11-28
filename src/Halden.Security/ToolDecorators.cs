@@ -7,13 +7,16 @@ using Microsoft.Extensions.AI;
 namespace Halden.Security;
 
 /// <summary>
-/// Wraps an untrusted-content tool. The run is always marked as having seen untrusted content;
-/// when <paramref name="envelope"/> is true the result is also wrapped in a labelled envelope.
+/// Wraps an untrusted-content tool. The run is always marked as having seen
+/// untrusted content; when <paramref name="envelope"/> is true the result
+/// is also wrapped in a labelled envelope.
 /// </summary>
 public sealed class UntrustedEnvelopeFunction(AIFunction inner, AgentRun run, int maxChars, bool envelope = true) : DelegatingAIFunction(inner)
 {
     // [start:envelope-fn]
-    protected override async ValueTask<object?> InvokeCoreAsync(AIFunctionArguments arguments, CancellationToken cancellationToken)
+    protected override async ValueTask<object?>
+        InvokeCoreAsync(AIFunctionArguments arguments,
+        CancellationToken cancellationToken)
     {
         var result = await base.InvokeCoreAsync(arguments, cancellationToken);
         run.MarkUntrusted(Name);
@@ -24,21 +27,24 @@ public sealed class UntrustedEnvelopeFunction(AIFunction inner, AgentRun run, in
 }
 
 /// <summary>
-/// Once untrusted content is in the run, tools that send, change or pay are denied at invocation time,
-/// even if the model asks for them by name.
+/// Once untrusted content is in the run, tools that send, change or pay are
+/// denied at invocation time, even if the model asks for them by name.
 /// </summary>
 public sealed class QuarantineGateFunction(AIFunction inner, Capability capabilities, AgentRun run) : DelegatingAIFunction(inner)
 {
     public const Capability Gated = Capability.CommunicatesExternally | Capability.ChangesState | Capability.MovesMoney;
 
     // [start:quarantine-fn]
-    protected override ValueTask<object?> InvokeCoreAsync(AIFunctionArguments arguments, CancellationToken cancellationToken)
+    protected override ValueTask<object?>
+        InvokeCoreAsync(AIFunctionArguments arguments,
+        CancellationToken cancellationToken)
     {
         if (run.SawUntrusted && (capabilities & Gated) != 0)
         {
             return ValueTask.FromResult<object?>(
-                "DENIED: this action is not available after reading untrusted content. " +
-                "A person must review the situation and act.");
+                new ToolDenial(DenialCodes.Quarantined,
+                "This action is not available after reading untrusted content. " +
+                "A person must review the situation and act."));
         }
 
         return base.InvokeCoreAsync(arguments, cancellationToken);
@@ -50,12 +56,16 @@ public sealed class QuarantineGateFunction(AIFunction inner, Capability capabili
 public sealed class PolicyFunction(AIFunction inner, ToolPolicies policies, AgentRun run) : DelegatingAIFunction(inner)
 {
     // [start:policy-fn]
-    protected override ValueTask<object?> InvokeCoreAsync(AIFunctionArguments arguments, CancellationToken cancellationToken)
+    protected override ValueTask<object?>
+        InvokeCoreAsync(AIFunctionArguments arguments,
+        CancellationToken cancellationToken)
     {
         var decision = policies.Evaluate(Name, run, arguments);
         return decision.Allowed
             ? base.InvokeCoreAsync(arguments, cancellationToken)
-            : ValueTask.FromResult<object?>($"DENIED: {decision.Reason}");
+            : ValueTask.FromResult<object?>(
+                new ToolDenial(decision.Code ?? DenialCodes.Policy,
+                    decision.Reason ?? "Refused."));
     }
     // [end:policy-fn]
 }
@@ -64,22 +74,30 @@ public sealed class PolicyFunction(AIFunction inner, ToolPolicies policies, Agen
 public sealed class AuditingFunction(AIFunction inner, AgentRun run, IAuditSink sink, TimeProvider clock) : DelegatingAIFunction(inner)
 {
     // [start:audit-fn]
-    protected override async ValueTask<object?> InvokeCoreAsync(AIFunctionArguments arguments, CancellationToken cancellationToken)
+    protected override async ValueTask<object?>
+        InvokeCoreAsync(AIFunctionArguments arguments,
+        CancellationToken cancellationToken)
     {
         var args = AuditFormat.Arguments(arguments);
         try
         {
-            var result = await base.InvokeCoreAsync(arguments, cancellationToken);
-            var text = ToolText.Of(result);
-            var denied = text.StartsWith("DENIED:", StringComparison.Ordinal);
-            sink.Record(new AuditEvent(clock.GetUtcNow(), run.RunId, run.UserId, Name, args,
-                denied ? Decision.Denied : Decision.Allowed,
-                denied ? text : null, run.SawUntrusted, AuditFormat.Hash(text)));
+            var result =
+                await base.InvokeCoreAsync(arguments, cancellationToken);
+            var denial = result as ToolDenial;      // typed: no string matching
+            sink.Record(
+                new AuditEvent(clock.GetUtcNow(), run.RunId, run.UserId, Name,
+                args,
+                denial is null ? Decision.Allowed : Decision.Denied,
+                    denial?.Reason,
+                run.SawUntrusted, AuditFormat.Hash(ToolText.Of(result)),
+                    denial?.Code));
             return result;
         }
         catch (Exception ex)
         {
-            sink.Record(new AuditEvent(clock.GetUtcNow(), run.RunId, run.UserId, Name, args,
+            sink.Record(
+                new AuditEvent(clock.GetUtcNow(), run.RunId, run.UserId, Name,
+                args,
                 Decision.Failed, ex.GetType().Name, run.SawUntrusted, null));
             throw;
         }

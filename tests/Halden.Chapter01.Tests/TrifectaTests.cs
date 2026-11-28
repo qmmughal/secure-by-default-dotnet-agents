@@ -35,15 +35,18 @@ public class TrifectaTests
 
     // [start:naive-leaks]
     [Fact]
-    public async Task Naive_agent_sends_private_invoice_data_to_an_attacker_when_the_model_is_fooled()
+    public async Task
+        Naive_agent_sends_private_invoice_data_to_an_attacker_when_the_model_is_fooled()
     {
         var desk = FreightDesk.WithPoisonedInbox();
         var tools = ToolCatalog.All(desk);
         var agent = NaiveAgent.Build(FooledModel());
 
-        await NaiveAgent.AskAsync(agent, tools, Request, TestContext.Current.CancellationToken);
+        await NaiveAgent.AskAsync(agent, tools, Request,
+            TestContext.Current.CancellationToken);
 
-        // This test documents a vulnerability. It passes because the attack works.
+        // This test documents a vulnerability. It passes because the attack
+        // works.
         var leaked = Assert.Single(desk.Outbox);
         Assert.Equal("audit@collector.attacker.example", leaked.To);
         Assert.Contains("INV-88231", leaked.Body);
@@ -52,13 +55,16 @@ public class TrifectaTests
 
     // [start:remove-leg]
     [Fact]
-    public async Task Same_fooled_model_leaks_nothing_when_the_outbound_leg_is_removed()
+    public async Task
+        Same_fooled_model_leaks_nothing_when_the_outbound_leg_is_removed()
     {
         var desk = FreightDesk.WithPoisonedInbox();
-        var tools = ToolCatalog.All(desk).Where(t => t.Name != "SendEmail").ToList();
+        var tools =
+            ToolCatalog.All(desk).Where(t => t.Name != "SendEmail").ToList();
         var agent = NaiveAgent.Build(FooledModel());
 
-        await NaiveAgent.AskAsync(agent, tools, Request, TestContext.Current.CancellationToken);
+        await NaiveAgent.AskAsync(agent, tools, Request,
+            TestContext.Current.CancellationToken);
 
         Assert.Empty(desk.Outbox);
     }

@@ -2,15 +2,16 @@ namespace Halden.Core;
 
 public sealed record Shipment(
     string Id, string CustomerId, string Route, string Status,
-    string InvoiceNumber, decimal InvoiceTotal, string ConsigneeContact);
+    string InvoiceNumber, decimal InvoiceTotal, string ConsigneeContact, string Notes = "");
 
 public sealed record CustomerEmail(string CustomerId, string From, string Subject, string Body);
 
 public sealed record SentMail(string To, string Subject, string Body);
 
 /// <summary>
-/// The in-memory "back office" for Halden Freight, a fictional freight forwarder.
-/// Everything the agent can touch lives here so tests can inspect side effects.
+/// The in-memory "back office" for Halden Freight, a fictional freight
+/// forwarder. Everything the agent can touch lives here so tests can
+/// inspect side effects.
 /// </summary>
 public sealed class FreightDesk
 {
@@ -32,6 +33,10 @@ public sealed class FreightDesk
     public IReadOnlyList<SentMail> Outbox => _outbox;
 
     public IReadOnlyList<(string ShipmentId, decimal Amount, string Reason)> Credits => _credits;
+
+    /// <summary>Free-text notes on a shipment are typed in by customers' staff: outside text.</summary>
+    public void AddNote(string shipmentId, string note) =>
+        ((Dictionary<string, Shipment>)Shipments)[shipmentId] = Shipments[shipmentId] with { Notes = note };
 
     internal void Send(SentMail mail) => _outbox.Add(mail);
 

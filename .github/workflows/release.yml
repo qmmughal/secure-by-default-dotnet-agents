@@ -1,4 +1,5 @@
-# Builds the MCP server and attaches signed provenance and an SBOM attestation to the build output.
+# Builds the MCP server, then attaches signed provenance and an SBOM
+# attestation to the build output.
 name: release
 
 on:
@@ -14,7 +15,8 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: read
-      id-token: write          # lets the attest action mint a short-lived signing identity
+      # Lets the attest action mint a short-lived signing identity.
+      id-token: write
       attestations: write      # stores the attestation
       artifact-metadata: write # records the artifact's metadata
     steps:
@@ -29,7 +31,8 @@ jobs:
       - name: Publish
         run: |
           dotnet restore src/Halden.McpServer --locked-mode
-          dotnet publish src/Halden.McpServer -c Release --no-restore -o publish
+          dotnet publish src/Halden.McpServer -c Release --no-restore \
+            -o publish
           tar -C publish -czf halden-mcpserver.tar.gz .
 
       - name: Attest build provenance

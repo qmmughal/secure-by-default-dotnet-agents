@@ -16,7 +16,9 @@ public static class ShipmentSummaryValidator
     private static readonly HashSet<string> Statuses = new(StringComparer.Ordinal) { "Booked", "In transit", "Delivered", "Delayed" };
 
     // [start:validate-output]
-    public static bool TryParse(string json, AgentRun run, FreightDesk desk, out ShipmentSummary? summary, out string error)
+    public static bool
+        TryParse(string json, AgentRun run, FreightDesk desk,
+        out ShipmentSummary? summary, out string error)
     {
         summary = null;
         error = "";
@@ -24,13 +26,18 @@ public static class ShipmentSummaryValidator
 
         try
         {
-            var parsed = JsonSerializer.Deserialize<ShipmentSummary>(json, Strict);
+            var parsed =
+                JsonSerializer.Deserialize<ShipmentSummary>(json, Strict);
             if (parsed is null) { error = "Empty."; return false; }
 
-            if (!desk.Shipments.TryGetValue(parsed.ShipmentId, out var known) || !run.AccountScope.Contains(known.CustomerId))
+            if (!desk.Shipments.TryGetValue(parsed.ShipmentId, out var known)
+                || !run.AccountScope.Contains(known.CustomerId))
             { error = "Unknown or out-of-scope shipment."; return false; }
-            if (!Statuses.Contains(parsed.Status)) { error = "Status is not an allowed value."; return false; }
-            if (parsed.Headline.Length > 140 || parsed.Headline.Any(char.IsControl)) { error = "Headline is not plain short text."; return false; }
+            if (!Statuses.Contains(parsed.Status))
+                { error = "Status is not an allowed value."; return false; }
+            if (parsed.Headline.Length > 140
+                || parsed.Headline.Any(char.IsControl))
+                { error = "Headline is not plain short text."; return false; }
 
             summary = parsed;
             return true;

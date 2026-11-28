@@ -21,30 +21,38 @@ builder.Services.AddHttpContextAccessor();
 builder.Services
     .AddAuthentication(options =>
     {
-        options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
-        options.DefaultChallengeScheme = McpAuthenticationDefaults.AuthenticationScheme;
+        options.DefaultAuthenticateScheme =
+            JwtBearerDefaults.AuthenticationScheme;
+        options.DefaultChallengeScheme =
+            McpAuthenticationDefaults.AuthenticationScheme;
     })
     .AddJwtBearer(options =>
     {
-        options.Authority = settings.Issuer;            // keys come from the issuer's published metadata
-        options.MapInboundClaims = false;               // keep "sub", "scp" and friends as issued
+        // keys come from the issuer's published metadata
+        options.Authority = settings.Issuer;
+        // keep "sub", "scp" and friends as issued
+        options.MapInboundClaims = false;
         options.TokenValidationParameters = new TokenValidationParameters
         {
             ValidateIssuer = true,
             ValidIssuer = settings.Issuer,
             ValidateAudience = true,
-            ValidAudience = settings.Resource,          // the token must be minted for THIS server
+            // the token must be minted for THIS server
+            ValidAudience = settings.Resource,
             ValidateLifetime = true,
             RequireExpirationTime = true,
             RequireSignedTokens = true,
-            ValidAlgorithms = [SecurityAlgorithms.RsaSha256, SecurityAlgorithms.EcdsaSha256],
+            ValidAlgorithms =
+                [SecurityAlgorithms.RsaSha256,
+                SecurityAlgorithms.EcdsaSha256],
             ClockSkew = TimeSpan.FromSeconds(30),
             NameClaimType = "sub",
         };
     })
     .AddMcp(options =>
     {
-        // Served at /.well-known/oauth-protected-resource/mcp and advertised in the 401 challenge.
+        // Served at /.well-known/oauth-protected-resource/mcp and
+        // advertised in the 401 challenge.
         options.ResourceMetadata = new ProtectedResourceMetadata
         {
             Resource = settings.Resource,
@@ -55,8 +63,11 @@ builder.Services
 
 builder.Services.AddAuthorization(options =>
 {
-    foreach (var scope in new[] { Scopes.ShipmentsRead, Scopes.CreditsWrite })
-        options.AddPolicy(scope, p => p.RequireAuthenticatedUser().AddRequirements(new ScopeRequirement(scope)));
+    foreach (
+        var scope in new[] { Scopes.ShipmentsRead, Scopes.CreditsWrite })
+        options.AddPolicy(scope,
+            p => p.RequireAuthenticatedUser()
+            .AddRequirements(new ScopeRequirement(scope)));
 });
 builder.Services.AddSingleton<IAuthorizationHandler, ScopeHandler>();
 // [end:mcp-auth]
@@ -67,7 +78,9 @@ builder.Services.AddRateLimiter(options =>
     options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
     options.AddPolicy("per-subject", httpContext =>
         RateLimitPartition.GetFixedWindowLimiter(
-            httpContext.User.FindFirst("sub")?.Value ?? httpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown",
+            httpContext.User.FindFirst("sub")?.Value
+                ?? httpContext.Connection.RemoteIpAddress?.ToString()
+                ?? "unknown",
             _ => new FixedWindowRateLimiterOptions
             {
                 PermitLimit = settings.PermitLimitPerMinute,
@@ -80,29 +93,44 @@ builder.Services.AddRateLimiter(options =>
 // [start:mcp-server]
 builder.Services
     .AddMcpServer()
-    .WithHttpTransport(o => o.Stateless = true)         // no session state to hijack or exhaust
-    .AddAuthorizationFilters()                          // honour [Authorize] on tools
-    .WithRequestFilters(filters => filters.AddCallToolFilter(next => async (context, ct) =>
+    // no session state to hijack or exhaust
+    .WithHttpTransport(o => o.Stateless = true)
+    // honour [Authorize] on tools
+    .AddAuthorizationFilters()
+    .WithRequestFilters(filters =>
+        filters.AddCallToolFilter(next => async (context, ct) =>
     {
-        var http = context.Services!.GetRequiredService<IHttpContextAccessor>().HttpContext;
+        var http =
+            context.Services!.GetRequiredService<IHttpContextAccessor>()
+            .HttpContext;
         var audit = context.Services!.GetRequiredService<IAuditSink>();
         string Who() => http?.User.Subject() ?? "anonymous";
-        void Record(Decision d, string? reason) => audit.Record(new AuditEvent(DateTimeOffset.UtcNow,
-            http?.TraceIdentifier ?? "-", Who(), context.Params!.Name, "", d, reason, false, null));
+        // The W3C trace id, so these lines join the agent's audit lines and
+        // the traces.
+        var traceId =
+            System.Diagnostics.Activity.Current?.TraceId.ToHexString()
+            ?? http?.TraceIdentifier ?? "-";
+        void Record(Decision d, string? reason) =>
+            audit.Record(new AuditEvent(DateTimeOffset.UtcNow,
+            traceId, Who(), context.Params!.Name, "", d, reason, false,
+                null));
         try
         {
             var result = await next(context, ct);
-            Record(result.IsError == true ? Decision.Denied : Decision.Allowed, null);
+            Record(result.IsError == true ? Decision.Denied
+                : Decision.Allowed, null);
             return result;
         }
-        catch (McpException ex)       // refusals thrown by tools: policy said no
+        // refusals thrown by tools: policy said no
+        catch (McpException ex)
         {
             Record(Decision.Denied, ex.Message);
             throw;
         }
         catch (Exception ex)
         {
-            Record(Decision.Failed, ex.GetType().Name);   // the type, never the message
+            // the type, never the message
+            Record(Decision.Failed, ex.GetType().Name);
             throw;
         }
     }))
@@ -114,10 +142,13 @@ var app = builder.Build();
 // [start:mcp-origin]
 app.Use(async (context, next) =>
 {
-    // Browsers always send Origin. A non-browser client does not. Reject unknown browser origins
-    // (DNS rebinding and cross-site requests against a locally reachable server).
+    // Browsers always send Origin. A non-browser client does not. Reject
+    // unknown browser origins (DNS rebinding and cross-site requests
+    // against a locally reachable server).
     var origin = context.Request.Headers.Origin.ToString();
-    if (origin.Length > 0 && !settings.AllowedOrigins.Contains(origin, StringComparer.OrdinalIgnoreCase))
+    if (origin.Length > 0
+        && !settings.AllowedOrigins.Contains(origin,
+        StringComparer.OrdinalIgnoreCase))
     {
         context.Response.StatusCode = StatusCodes.Status403Forbidden;
         return;
@@ -127,9 +158,27 @@ app.Use(async (context, next) =>
 });
 // [end:mcp-origin]
 
-app.UseAuthentication();
-app.UseAuthorization();
+// [start:mcp-pipeline]
+app.Use(async (context, next) =>
+{
+    await next();
+    // Refusals before any tool runs are still events worth seeing.
+    if (context.Response.StatusCode is 401 or 403 or 429)
+        context.RequestServices.GetRequiredService<IAuditSink>()
+            .Record(new AuditEvent(
+            DateTimeOffset.UtcNow,
+            System.Diagnostics.Activity.Current?.TraceId.ToHexString()
+                ?? context.TraceIdentifier,
+            context.User.Subject(), "(http)", context.Request.Path,
+                Decision.Denied,
+            $"HTTP {context.Response.StatusCode}", false, null));
+});
+app.UseAuthentication();      // who is calling (no decision yet)
+// before authorization, so anonymous floods are limited too
 app.UseRateLimiter();
+app.UseScopeChallenge(settings);
+app.UseAuthorization();       // 401 for missing or invalid tokens
+// [end:mcp-pipeline]
 
 app.MapMcp("/mcp").RequireAuthorization().RequireRateLimiting("per-subject");
 

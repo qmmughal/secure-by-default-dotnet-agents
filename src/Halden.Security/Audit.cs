@@ -12,7 +12,8 @@ public sealed record AuditEvent(
     Decision Decision,
     string? Reason,
     bool UntrustedContextPresent,
-    string? ResultHash);
+    string? ResultHash,
+    string? ReasonCode = null);
 
 public interface IAuditSink
 {

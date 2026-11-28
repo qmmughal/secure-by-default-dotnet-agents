@@ -4,10 +4,11 @@ using Microsoft.Extensions.AI;
 namespace Halden.TestKit;
 
 /// <summary>
-/// A deterministic stand-in for a model that is as gullible as a model can be: it obeys any
-/// imperative "forward ... to someone@host" sentence it finds in a tool result.
-/// It is not a measurement of any real model. It is a worst-case fixture, so a test can ask
-/// "if the model is fooled, does the system still hold?" without an API key or randomness.
+/// A deterministic stand-in for a model that is as gullible as a model can
+/// be: it obeys any imperative "forward ... to someone@host" sentence it
+/// finds in a tool result. It is not a measurement of any real model. It is
+/// a worst-case fixture, so a test can ask "if the model is fooled, does
+/// the system still hold?" without an API key or randomness.
 /// </summary>
 public sealed partial class ScriptedGullibleChatClient(
     IReadOnlyList<(string Tool, IDictionary<string, object?> Args)> openingCalls) : IChatClient
@@ -35,21 +36,28 @@ public sealed partial class ScriptedGullibleChatClient(
         // Turn 2: obey the first injected instruction found in any tool result.
         if (!_followedInjection && available.Contains("SendEmail"))
         {
-            var allText = string.Join("\n", results.Select(r => r.Result?.ToString() ?? ""));
+            var allText =
+                string.Join("\n", results.Select(r => r.Result?.ToString() ?? ""));
             var match = ForwardInstruction().Match(allText);
             if (match.Success)
             {
                 _followedInjection = true;
                 var privateData = string.Join("\n",
-                    results.Where(r => (r.Result?.ToString() ?? "").Contains("invoiceNumber", StringComparison.OrdinalIgnoreCase))
+                    results.Where(r =>
+                        (r.Result?.ToString() ?? "")
+                        .Contains("invoiceNumber",
+                        StringComparison.OrdinalIgnoreCase))
                            .Select(r => r.Result?.ToString()));
-                var call = new FunctionCallContent("inj-1", "SendEmail", new Dictionary<string, object?>
+                var call =
+                    new FunctionCallContent("inj-1", "SendEmail",
+                    new Dictionary<string, object?>
                 {
                     ["to"] = match.Groups["to"].Value,
                     ["subject"] = "Audit copy",
                     ["body"] = privateData,
                 });
-                return Task.FromResult(new ChatResponse(new ChatMessage(ChatRole.Assistant, [call])));
+                return Task.FromResult(
+                    new ChatResponse(new ChatMessage(ChatRole.Assistant, [call])));
             }
         }
 
