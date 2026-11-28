@@ -1,0 +1,1649 @@
+{
+  "files": [
+    {
+      "fileName": "./Halden.McpServer.staticwebassets.endpoints.json",
+      "SPDXID": "SPDXRef-File--Halden.McpServer.staticwebassets.endpoints.json-0A8AB028FD7712A07801C5969FED6A63AAB5BA24",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c1686417e8d5c31bba969f12b6f3d2b35e6609adb5ca42f212261a3a02771aac"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0a8ab028fd7712a07801c5969fed6a63aab5ba24"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./System.IdentityModel.Tokens.Jwt.dll",
+      "SPDXID": "SPDXRef-File--System.IdentityModel.Tokens.Jwt.dll-70ACC010D68CDEE930C9ABFF863427CE7714AFEE",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3d55b14eabadaf18aefea2c4eb085428e0485063ae3ea91cac072e3b5f951a83"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "70acc010d68cdee930c9abff863427ce7714afee"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.IdentityModel.Protocols.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.IdentityModel.Protocols.dll-B737706767CAC32A94327EB13D0396D2B7DD3038",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "40ada0b98384788970117cadf63863edd99bd5bd6fb8076f6da68d65f6dbda4f"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b737706767cac32a94327eb13d0396d2b7dd3038"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.ML.Tokenizers.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.ML.Tokenizers.dll-9A70B1FF83A56E17E93CDFCC2528B56968A2D918",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "04b9cb9a6bce333071e071c6735a8914bb55e1ea1f197707ed71bf4cabf6ca77"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9a70b1ff83a56e17e93cdfcc2528b56968a2d918"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Extensions.Compliance.Redaction.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Extensions.Compliance.Redaction.dll-90A1223132471A56586FE9D64022A2A47FD15646",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f4a76b5f0163db35dc972f107999f27af48d1dffaabae54186b5feab96b229d4"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "90a1223132471a56586fe9d64022a2a47fd15646"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.AspNetCore.Authentication.JwtBearer.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.AspNetCore.Authentication.JwtBearer.dll-6439613E278CD3824A7E143C149C30D8A24E7309",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "72e92fee361e22a2955d133084062dd816f1282473c7fc11d1d76f905883318f"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6439613e278cd3824a7e143c149c30d8a24e7309"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.Security.dll",
+      "SPDXID": "SPDXRef-File--Halden.Security.dll-15BAF93BA760429D2D209C13E1D5F0AFF53C62B9",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0b89152d2bd0cf820bcfc945c13824459c00a09835ac6c9f84d31ba4284ad36b"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "15baf93ba760429d2d209c13e1d5f0aff53c62b9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.McpServer.dll",
+      "SPDXID": "SPDXRef-File--Halden.McpServer.dll-F12CD2D60FBF366C5FCAA6D54566C3ED9FA1CF32",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "489172f7bf9e97bc7ddb231e31406d978fbf03c8a49f97c200cd64dab47bcbd5"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f12cd2d60fbf366c5fcaa6d54566c3ed9fa1cf32"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.IdentityModel.Tokens.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.IdentityModel.Tokens.dll-990B18F8E6A3166E25CD6786F5E3ACBEA713FA62",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "106db045348a9b767f3002d4ec3bb582c9141f6d8e9966e1e0ad58a71ba42b8b"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "990b18f8e6a3166e25cd6786f5e3acbea713fa62"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.IdentityModel.Protocols.OpenIdConnect.dll-28C3DEFBF1A85BEBF73F3B9E8CE4D73B6E958908",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7921aef6fa1da2e563a237dda129b12407ac6c56448bb0eb7eebc59bb6c6babb"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "28c3defbf1a85bebf73f3b9e8ce4d73b6e958908"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/win-arm64/native/e_sqlite3.dll",
+      "SPDXID": "SPDXRef-File--runtimes-win-arm64-native-e-sqlite3.dll-C8F96557CF4C7B427D49F39B0F36A077FDEDBAD9",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4177542756bd94f75b55fb74367e0cf34e66a88ffaf95755489af14c6ca2f792"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c8f96557cf4c7b427d49f39b0f36a077fdedbad9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a",
+      "SPDXID": "SPDXRef-File--runtimes-browser-wasm-nativeassets-net9.0-e-sqlite3.a-FA43C68AAEF89950B1BF958FDDC1956C2FE5E38B",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c64ae8d44dc3e1aa03aca4e79ccc501cbc3a3c490e8e2ea9e369367f68cf0f21"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "fa43c68aaef89950b1bf958fddc1956c2fe5e38b"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.Security.pdb",
+      "SPDXID": "SPDXRef-File--Halden.Security.pdb-414EC09188EDE08FE6830B7344796B9FFD0C7C14",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "af0bbfb2b89cc1911aa1e491bad5fd38b728fb868193ce1f3eddab55838d6435"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "414ec09188ede08fe6830b7344796b9ffd0c7c14"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.McpServer",
+      "SPDXID": "SPDXRef-File--Halden.McpServer-256B24B5467B0B7C130D0DB1051F154E0617F719",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "108425ebedb39b83d5d774b307e5de2dfaa6c8511cf9894d0726dfade66228a4"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "256b24b5467b0b7c130d0db1051f154e0617f719"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Extensions.AI.Evaluation.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Extensions.AI.Evaluation.dll-3828D17FF95E3C54C9B5F8C2F62CA0CFDDADACE5",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "635b81eae2dc2111a01cc024d9c6b6943676cc83518b7bd80256e4ffc31bdc5f"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3828d17ff95e3c54c9b5f8c2f62ca0cfddadace5"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib",
+      "SPDXID": "SPDXRef-File--runtimes-maccatalyst-arm64-native-libe-sqlite3.dylib-B83ABED9100E0F46800758C6CD064A83287FD578",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8d63d80bc6caa754679d6fc89fd741a32c156f136c34759cc8fff8cd51468a93"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b83abed9100e0f46800758c6cd064a83287fd578"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/osx-arm64/native/libe_sqlite3.dylib",
+      "SPDXID": "SPDXRef-File--runtimes-osx-arm64-native-libe-sqlite3.dylib-EA21A82E59798CC138B546A893524C5B1DECAB26",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "09fe20a6c050912a7944b2f2f2981debe31679f7919f523c87251ae8cf0f2daa"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ea21a82e59798cc138b546a893524c5b1decab26"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./ModelContextProtocol.AspNetCore.dll",
+      "SPDXID": "SPDXRef-File--ModelContextProtocol.AspNetCore.dll-6AF3FB971C52069963AE67B05F316BCEBB4A5885",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3b0fa27821e6220571b93365886452d9d5383d90fdf01bf57e4432ab6deac940"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6af3fb971c52069963ae67b05f316bcebb4a5885"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/win-x86/native/e_sqlite3.dll",
+      "SPDXID": "SPDXRef-File--runtimes-win-x86-native-e-sqlite3.dll-BA1BAE34575B235D0E527D321D67D0D5097392BA",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d13eb819d1353d98c684c88672868bbfcc6a52eb5987bdf2557ec02fabce4ea7"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ba1bae34575b235d0e527d321d67d0d5097392ba"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Extensions.AI.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Extensions.AI.dll-6433A86C0B6B391A2E2A9C45090860C3CB6B21B8",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0ddca8e269ed35b71f708c6e2622d2a8f1fac1bf376e9f92254add34b5712803"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6433a86c0b6b391a2e2a9c45090860c3cb6b21b8"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Agents.AI.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Agents.AI.dll-F17007EB8F359E0C682D3EE5676D57BBCDD90D1E",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7feb1de573a5e4d96da7c7d4ace6b9be827083608c7f40e5c0c6bfb1327ed6ef"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f17007eb8f359e0c682d3ee5676d57bbcdd90d1e"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-arm/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-arm-native-libe-sqlite3.so-1514C9E4FE66D5F27C5F65751EE6D98F5FA0F720",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "43556c2f5075857bf57be1136d556733bdc27195884fbdde127cd976d1c25ad5"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1514c9e4fe66d5f27c5f65751ee6d98f5fa0f720"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-musl-x64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-musl-x64-native-libe-sqlite3.so-7C076B101149D52A0EE63A093DDFE7F6C6681D8E",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "647b7b5886526691aed58e0fcbb56dc1e6dea8b1f9f5390782f0c95269250db1"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "7c076b101149d52a0ee63a093ddfe7f6c6681d8e"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-x86/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-x86-native-libe-sqlite3.so-2563674EBBC729B133D9A510C2085FBC7FE7B9E9",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "fe8229e5baeaf21e721cf65626a6b07ec22d9b17d07bd624e7a77927174277f1"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2563674ebbc729b133d9a510c2085fbc7fe7b9e9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.IdentityModel.Logging.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.IdentityModel.Logging.dll-F6E08F8C69A544462D22A97F7CBFE8543AD0B9FD",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2bc4582ae62236f066901a7dcb2a88d04a181ad1978f2db2f4314df6ae1a50c6"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f6e08f8c69a544462d22a97f7cbfe8543ad0b9fd"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./web.config",
+      "SPDXID": "SPDXRef-File--web.config-5E4F94CAE398EB479B23773D58FADBD1C603647E",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b11435a2766284e7b8987546aac3b8dd2588180a06191cfc030526e1cef82c55"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5e4f94cae398eb479b23773d58fadbd1c603647e"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Extensions.AI.Abstractions.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Extensions.AI.Abstractions.dll-C869A2B244488226DE39A06F83243FAA56736606",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "845cc39b20e05969dcd22d2c5ad99e7d868e2948d6d4db465162814d3ae1ff87"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c869a2b244488226de39a06f83243faa56736606"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.McpServer.runtimeconfig.json",
+      "SPDXID": "SPDXRef-File--Halden.McpServer.runtimeconfig.json-0893C010DA92DFD558AD42E15363C0F78AC6FC05",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f71b4c67b5233a19be9131b5fe4b45fe7829997cf2b42e762d6baa037da93863"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0893c010da92dfd558ad42e15363c0f78ac6fc05"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-s390x/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-s390x-native-libe-sqlite3.so-C55B829A7556DB56E89FE6D6FC57F90C51A9E84C",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "dfd5ab35f6d61155a3c629d0bceff4d6e0f0f190983f3fb8f681fb34ec08c67e"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c55b829a7556db56e89fe6d6fc57f90c51a9e84c"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/osx-x64/native/libe_sqlite3.dylib",
+      "SPDXID": "SPDXRef-File--runtimes-osx-x64-native-libe-sqlite3.dylib-0FD9ECA928FB72D6D010A584B8958CBD9037D08B",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "02344e1d0bcb5ed447ad9b79ed19e37a590fb1ece3eba1e63efbc35e36e47bdf"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0fd9eca928fb72d6d010a584b8958cbd9037d08b"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/win-x64/native/e_sqlite3.dll",
+      "SPDXID": "SPDXRef-File--runtimes-win-x64-native-e-sqlite3.dll-9F1D634AEA89F0DC0ED5B3F59D8DA49B0EFD5F3E",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b7385d722c83fb52142a00477a726723745916d22a555711ee89834c1111fb2e"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9f1d634aea89f0dc0ed5b3f59d8da49b0efd5f3e"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Extensions.VectorData.Abstractions.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Extensions.VectorData.Abstractions.dll-BEA87DD010BE2DA9B78956EFCDF20DC66BE19BB9",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9a978aedcb83ff5c5a1f8f3b2137dca8608db2a1030e28b6f281a91046c869ed"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bea87dd010be2da9b78956efcdf20dc66be19bb9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Google.Protobuf.dll",
+      "SPDXID": "SPDXRef-File--Google.Protobuf.dll-668CA8DCCD2909CA430D5A37815AA6A72009EEC0",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b71be7a4e721d1b79456a0b52602a01a4414eb09bab4a04400f6f9d8a3895157"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "668ca8dccd2909ca430d5a37815aa6a72009eec0"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./ModelContextProtocol.Core.dll",
+      "SPDXID": "SPDXRef-File--ModelContextProtocol.Core.dll-D176CD0408DA90981DCBAF37FEB63AC89C64A5C3",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "25d2e70a474e1675c27d7d07441153ded7ac9951f0310a229fb2a88dee26fe99"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d176cd0408da90981dcbaf37feb63ac89c64a5c3"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Extensions.Compliance.Abstractions.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Extensions.Compliance.Abstractions.dll-F76B47D7CEF90FF9D37A2C6962BDC08A4684B30E",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "86c04028f51cb2e6eb555d1b5ab6c5018405d864b852387fb149cd1b84359e1a"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "f76b47d7cef90ff9d37a2c6962bdc08a4684b30e"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-arm64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-arm64-native-libe-sqlite3.so-669F21300D235A9D965A2F9B6B7AD72643574840",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "707fff6b18c1f083158e7a543c8d2545d5485f547ffd96db29679a95f52878d5"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "669f21300d235a9d965a2f9b6b7ad72643574840"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-musl-arm64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-musl-arm64-native-libe-sqlite3.so-21BD632B8DD530C5FCE719C58655706C93364B9B",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "530e2f74f259fe04faa4b595336e671fab5eedbb6f4e94dad59494efb7b00c2a"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "21bd632b8dd530c5fce719c58655706c93364b9b"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/maccatalyst-x64/native/libe_sqlite3.dylib",
+      "SPDXID": "SPDXRef-File--runtimes-maccatalyst-x64-native-libe-sqlite3.dylib-CD09A3619C6158A6065C726D5338457B776ED0BC",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "43d27adbc5ba40850bac42a12aea08314a22a43d3ce77cdc7a6cc47ecffb5746"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "cd09a3619c6158a6065c726d5338457b776ed0bc"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.IdentityModel.Abstractions.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.IdentityModel.Abstractions.dll-1C7E4179F91B8EB9B0EAB2F6A6B65ADDDABA7DB7",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "84a6c307fe84453c9fc3a1af45bf2302b5d2aba4d5b9bfb7d581d6a28787461f"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1c7e4179f91b8eb9b0eab2f6a6b65adddaba7db7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Agents.AI.Abstractions.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Agents.AI.Abstractions.dll-6CF68DCCCB43E4FF9B49CFE5AAEDA332D35F61A9",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "81e4beabdb89242c7df0ae341b653dfe06aa1b494f1829b89dbe57ec9103e66e"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6cf68dcccb43e4ff9b49cfe5aaeda332d35f61a9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./SQLitePCLRaw.provider.e_sqlite3.dll",
+      "SPDXID": "SPDXRef-File--SQLitePCLRaw.provider.e-sqlite3.dll-C4D18A8C5D41BB943295825F0863FC443A4212D2",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c4d18a8c5d41bb943295825f0863fc443a4212d2"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.McpServer.pdb",
+      "SPDXID": "SPDXRef-File--Halden.McpServer.pdb-030BBD2F60A36484B9A8D225579CB7E45396A505",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "42d809bbc0e5e84babe80113c08bd479ec86e091cc114a508c9a31876b1add83"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "030bbd2f60a36484b9a8d225579cb7e45396a505"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-armel/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-armel-native-libe-sqlite3.so-76D0CF57FD1A492EF2F2772C97DF8222AE569CA0",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3f4d9b9ca49bb3f100882e78ba85807398cee19b481bfd4c301a8f5f58d48540"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "76d0cf57fd1a492ef2f2772c97df8222ae569ca0"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-ppc64le/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-ppc64le-native-libe-sqlite3.so-6A84C01BBD74E7DEA22365D9649E9410E5D3F732",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1ef00b5e3ac63e491f59ecf587680fc52ad844cea62e0a879a1315ef6bd10fc6"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6a84c01bbd74e7dea22365d9649e9410e5d3f732"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-musl-s390x/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-musl-s390x-native-libe-sqlite3.so-9F14FDD5F39115C67340CD4CE6555C1427A4CFAF",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "64260c0460ad6efa7dce9263bff7a4b64ad66172ccc580cb09181c845e1a3407"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9f14fdd5f39115c67340cd4ce6555c1427a4cfaf"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.IdentityModel.JsonWebTokens.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.IdentityModel.JsonWebTokens.dll-9F9AEF4CD4D87549969A20DDA0DE54F9C14CD20B",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4f61fd3d3f5003951a09cdd27ffdc3c4841a158d27a6d7247be3e5939e7dab32"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9f9aef4cd4d87549969a20dda0de54f9c14cd20b"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./SQLitePCLRaw.batteries_v2.dll",
+      "SPDXID": "SPDXRef-File--SQLitePCLRaw.batteries-v2.dll-B2263C8EB45FAB55C7757FFCE23ECBF4ED0654AA",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b2263c8eb45fab55c7757ffce23ecbf4ed0654aa"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./ModelContextProtocol.dll",
+      "SPDXID": "SPDXRef-File--ModelContextProtocol.dll-086F09BA10DE3775A42161893BF94757BE5CBABC",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9e744f19ec28f11093e069085c0165494c45a0a974154a17048171d70b83270a"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "086f09ba10de3775a42161893bf94757be5cbabc"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.Core.dll",
+      "SPDXID": "SPDXRef-File--Halden.Core.dll-E1559D18BA022FC0834F4BE56BBC2D29D2688A6A",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1936eb4cac7811f571a616a43cb4f6d7d87826bae6295d662b89fab9dd021bae"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e1559d18ba022fc0834f4be56bbc2d29d2688a6a"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Data.Sqlite.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Data.Sqlite.dll-D58A533567A777C6C14684D6E23EB839AAA73540",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6db4849bbdfd10a8f675cbd30f188903b9e1c193894c9d30f84bdbc41442e202"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d58a533567a777c6c14684d6e23eb839aaa73540"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-riscv64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-riscv64-native-libe-sqlite3.so-D3CA7469A68C946D908E9F668A50BAC8DA6313F6",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6b390eecbc6f55c44d9ab8a774f1fe4283dfb33a72e6f29f4e0b173065e7e105"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d3ca7469a68c946d908e9f668a50bac8da6313f6"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-x64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-x64-native-libe-sqlite3.so-CE9A347253A2E7650A6B8A96184DD0BB0057F04C",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ce9a347253a2e7650a6b8a96184dd0bb0057f04c"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./System.Numerics.Tensors.dll",
+      "SPDXID": "SPDXRef-File--System.Numerics.Tensors.dll-793DF54A7ED013319D05CF9B641C4ABA92296785",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "93b9f90181b475e4abdb2ad66561c9472d7da97ba9e9576c016402ad6e6a4cf6"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "793df54a7ed013319d05cf9b641c4aba92296785"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.McpServer.deps.json",
+      "SPDXID": "SPDXRef-File--Halden.McpServer.deps.json-E7D0A07CE5680ED1BC8E59B5DA0030FD3ADB5CD9",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "913b28f4994e0d77141e0f9b8141eea7b0cedd5b60ddc50bafd36017b92af15e"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e7d0a07ce5680ed1bc8e59b5da0030fd3adb5cd9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Microsoft.Bcl.Cryptography.dll",
+      "SPDXID": "SPDXRef-File--Microsoft.Bcl.Cryptography.dll-99C17F42DDBCCE2D04325FF049DC5CBACDE76ED4",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "91c6bab93638c268569a38bc87770a5e3ef9932676f5b7a6d47aef4208062925"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "99c17f42ddbcce2d04325ff049dc5cbacde76ed4"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./Halden.Core.pdb",
+      "SPDXID": "SPDXRef-File--Halden.Core.pdb-5EE299AD55895E810D9D892E5FF2043D4801C3D1",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b4f35d1ea23a0eff22e6bc7c94af5a564c006654a7da48e3a1e27d38dff4c01d"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5ee299ad55895e810d9d892e5ff2043d4801c3d1"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./SQLitePCLRaw.core.dll",
+      "SPDXID": "SPDXRef-File--SQLitePCLRaw.core.dll-324DEA9C2E1F3089E2D537AB9020A475D59B74BA",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "324dea9c2e1f3089e2d537ab9020a475d59b74ba"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-musl-riscv64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-musl-riscv64-native-libe-sqlite3.so-6C97B0C6D35325D9BADD20425D8F957709D1EFA7",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d8e54eb7dc52ea0a7df9b78ac6feb85af429e7264613099df478825dea5805d4"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6c97b0c6d35325d9badd20425d8f957709d1efa7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-mips64/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-mips64-native-libe-sqlite3.so-345FF48531FBD1D8F40B19966A5A37C0C29795F4",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "985884523e512414f3e50aa359f08dad3ce635e99405e7823de9b26a7db38d09"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "345ff48531fbd1d8f40b19966a5a37c0c29795f4"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./runtimes/linux-musl-arm/native/libe_sqlite3.so",
+      "SPDXID": "SPDXRef-File--runtimes-linux-musl-arm-native-libe-sqlite3.so-0AF0F037C82579CAC8F81FCBEC27AB0549526C09",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7fec7057d16e8b5ae54fed0c42a0e6b85e40df0d57092ef20cd647a4e1c1e0ed"
+        },
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0af0f037c82579cac8f81fcbec27ab0549526c09"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "packages": [
+    {
+      "name": "Microsoft.IdentityModel.Tokens",
+      "SPDXID": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Abstractions",
+      "SPDXID": "SPDXRef-Package-B3780ED0FD4CEB443D126432E4EB12DCBBC58E792533D71AFFC400FC2561A57A",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.Extensions.AI.Abstractions",
+      "SPDXID": "SPDXRef-Package-4901AAD68C7CA5E1ECE0FBE20053494D4444BC1D7F467735A498581C6731BD1A",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "10.11.1",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.AI.Abstractions@10.11.1"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Logging",
+      "SPDXID": "SPDXRef-Package-E02C9816C9565189CF4C0A47594C1D3075E16779C8902D7D00887BA91B4EEA2B",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "ModelContextProtocol",
+      "SPDXID": "SPDXRef-Package-15D8426E6D3F3781A21C285AF832B0916D7C8CB372DE6CA74ED5D1C6DED3CD06",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.4.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ModelContextProtocol@2.4.0"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "System.IdentityModel.Tokens.Jwt",
+      "SPDXID": "SPDXRef-Package-07A27C620AB207A1EAC9DDAAE5C76EDE0A1DEE0925DE849CCE94A716A0C3372D",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "ModelContextProtocol.AspNetCore",
+      "SPDXID": "SPDXRef-Package-A68639319AAA3DCBB68DB79B04E951DC5854D16D17D0B9E023F804BBA98901B1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.4.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ModelContextProtocol.AspNetCore@2.4.0"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.Bcl.Cryptography",
+      "SPDXID": "SPDXRef-Package-1445916D59CDE56D3BFC79EABFEA040FB8A97826B755074AADDB0820DDDA346B",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "10.0.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+      "SPDXID": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "10.0.15",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.15"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.IdentityModel.JsonWebTokens",
+      "SPDXID": "SPDXRef-Package-97CE8C793FB787EB512FDAC6BA6222D0CD511A0BA548D2016E1E679D4667B575",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "ModelContextProtocol.Core",
+      "SPDXID": "SPDXRef-Package-B39C50DEBE0B95F2DB2E31ECF1F35B1F9E3D5867D3ED2090B67586DF5AB636C4",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.4.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ModelContextProtocol.Core@2.4.0"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Protocols",
+      "SPDXID": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+      "SPDXID": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.19.2",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
+        }
+      ],
+      "supplier": "NOASSERTION"
+    },
+    {
+      "name": "Halden.McpServer",
+      "SPDXID": "SPDXRef-RootPackage",
+      "downloadLocation": "NOASSERTION",
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "82faaa45c3f6c58487f0515480810ed38aef2ce1"
+      },
+      "filesAnalyzed": true,
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoFromFiles": [
+        "NOASSERTION"
+      ],
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:swid/Halden%20Freight/halden.example/Halden.McpServer@1.0.0?tag_id=01f6465c-fb40-4da2-bce2-7a219fe1f63d"
+        }
+      ],
+      "supplier": "Organization: Halden Freight",
+      "hasFiles": [
+        "SPDXRef-File--runtimes-win-x64-native-e-sqlite3.dll-9F1D634AEA89F0DC0ED5B3F59D8DA49B0EFD5F3E",
+        "SPDXRef-File--runtimes-osx-x64-native-libe-sqlite3.dylib-0FD9ECA928FB72D6D010A584B8958CBD9037D08B",
+        "SPDXRef-File--runtimes-linux-s390x-native-libe-sqlite3.so-C55B829A7556DB56E89FE6D6FC57F90C51A9E84C",
+        "SPDXRef-File--Halden.McpServer.runtimeconfig.json-0893C010DA92DFD558AD42E15363C0F78AC6FC05",
+        "SPDXRef-File--Microsoft.Extensions.AI.Abstractions.dll-C869A2B244488226DE39A06F83243FAA56736606",
+        "SPDXRef-File--web.config-5E4F94CAE398EB479B23773D58FADBD1C603647E",
+        "SPDXRef-File--Microsoft.IdentityModel.Logging.dll-F6E08F8C69A544462D22A97F7CBFE8543AD0B9FD",
+        "SPDXRef-File--Microsoft.Extensions.Compliance.Redaction.dll-90A1223132471A56586FE9D64022A2A47FD15646",
+        "SPDXRef-File--runtimes-linux-x86-native-libe-sqlite3.so-2563674EBBC729B133D9A510C2085FBC7FE7B9E9",
+        "SPDXRef-File--runtimes-linux-musl-x64-native-libe-sqlite3.so-7C076B101149D52A0EE63A093DDFE7F6C6681D8E",
+        "SPDXRef-File--runtimes-linux-arm-native-libe-sqlite3.so-1514C9E4FE66D5F27C5F65751EE6D98F5FA0F720",
+        "SPDXRef-File--Microsoft.Agents.AI.dll-F17007EB8F359E0C682D3EE5676D57BBCDD90D1E",
+        "SPDXRef-File--Microsoft.Extensions.AI.dll-6433A86C0B6B391A2E2A9C45090860C3CB6B21B8",
+        "SPDXRef-File--ModelContextProtocol.AspNetCore.dll-6AF3FB971C52069963AE67B05F316BCEBB4A5885",
+        "SPDXRef-File--Microsoft.IdentityModel.Protocols.dll-B737706767CAC32A94327EB13D0396D2B7DD3038",
+        "SPDXRef-File--runtimes-maccatalyst-x64-native-libe-sqlite3.dylib-CD09A3619C6158A6065C726D5338457B776ED0BC",
+        "SPDXRef-File--runtimes-linux-musl-arm64-native-libe-sqlite3.so-21BD632B8DD530C5FCE719C58655706C93364B9B",
+        "SPDXRef-File--runtimes-linux-arm64-native-libe-sqlite3.so-669F21300D235A9D965A2F9B6B7AD72643574840",
+        "SPDXRef-File--Microsoft.Extensions.Compliance.Abstractions.dll-F76B47D7CEF90FF9D37A2C6962BDC08A4684B30E",
+        "SPDXRef-File--ModelContextProtocol.Core.dll-D176CD0408DA90981DCBAF37FEB63AC89C64A5C3",
+        "SPDXRef-File--Google.Protobuf.dll-668CA8DCCD2909CA430D5A37815AA6A72009EEC0",
+        "SPDXRef-File--Microsoft.Extensions.VectorData.Abstractions.dll-BEA87DD010BE2DA9B78956EFCDF20DC66BE19BB9",
+        "SPDXRef-File--Halden.McpServer.staticwebassets.endpoints.json-0A8AB028FD7712A07801C5969FED6A63AAB5BA24",
+        "SPDXRef-File--runtimes-linux-musl-s390x-native-libe-sqlite3.so-9F14FDD5F39115C67340CD4CE6555C1427A4CFAF",
+        "SPDXRef-File--runtimes-linux-ppc64le-native-libe-sqlite3.so-6A84C01BBD74E7DEA22365D9649E9410E5D3F732",
+        "SPDXRef-File--runtimes-linux-armel-native-libe-sqlite3.so-76D0CF57FD1A492EF2F2772C97DF8222AE569CA0",
+        "SPDXRef-File--Halden.McpServer.pdb-030BBD2F60A36484B9A8D225579CB7E45396A505",
+        "SPDXRef-File--SQLitePCLRaw.provider.e-sqlite3.dll-C4D18A8C5D41BB943295825F0863FC443A4212D2",
+        "SPDXRef-File--Microsoft.Agents.AI.Abstractions.dll-6CF68DCCCB43E4FF9B49CFE5AAEDA332D35F61A9",
+        "SPDXRef-File--Microsoft.IdentityModel.Abstractions.dll-1C7E4179F91B8EB9B0EAB2F6A6B65ADDDABA7DB7",
+        "SPDXRef-File--Microsoft.AspNetCore.Authentication.JwtBearer.dll-6439613E278CD3824A7E143C149C30D8A24E7309",
+        "SPDXRef-File--runtimes-win-x86-native-e-sqlite3.dll-BA1BAE34575B235D0E527D321D67D0D5097392BA",
+        "SPDXRef-File--runtimes-osx-arm64-native-libe-sqlite3.dylib-EA21A82E59798CC138B546A893524C5B1DECAB26",
+        "SPDXRef-File--runtimes-maccatalyst-arm64-native-libe-sqlite3.dylib-B83ABED9100E0F46800758C6CD064A83287FD578",
+        "SPDXRef-File--Microsoft.Extensions.AI.Evaluation.dll-3828D17FF95E3C54C9B5F8C2F62CA0CFDDADACE5",
+        "SPDXRef-File--Halden.McpServer-256B24B5467B0B7C130D0DB1051F154E0617F719",
+        "SPDXRef-File--Halden.Security.pdb-414EC09188EDE08FE6830B7344796B9FFD0C7C14",
+        "SPDXRef-File--Microsoft.ML.Tokenizers.dll-9A70B1FF83A56E17E93CDFCC2528B56968A2D918",
+        "SPDXRef-File--runtimes-browser-wasm-nativeassets-net9.0-e-sqlite3.a-FA43C68AAEF89950B1BF958FDDC1956C2FE5E38B",
+        "SPDXRef-File--runtimes-win-arm64-native-e-sqlite3.dll-C8F96557CF4C7B427D49F39B0F36A077FDEDBAD9",
+        "SPDXRef-File--Microsoft.IdentityModel.Protocols.OpenIdConnect.dll-28C3DEFBF1A85BEBF73F3B9E8CE4D73B6E958908",
+        "SPDXRef-File--Microsoft.IdentityModel.Tokens.dll-990B18F8E6A3166E25CD6786F5E3ACBEA713FA62",
+        "SPDXRef-File--Halden.McpServer.dll-F12CD2D60FBF366C5FCAA6D54566C3ED9FA1CF32",
+        "SPDXRef-File--Halden.Security.dll-15BAF93BA760429D2D209C13E1D5F0AFF53C62B9",
+        "SPDXRef-File--System.IdentityModel.Tokens.Jwt.dll-70ACC010D68CDEE930C9ABFF863427CE7714AFEE",
+        "SPDXRef-File--runtimes-linux-x64-native-libe-sqlite3.so-CE9A347253A2E7650A6B8A96184DD0BB0057F04C",
+        "SPDXRef-File--runtimes-linux-riscv64-native-libe-sqlite3.so-D3CA7469A68C946D908E9F668A50BAC8DA6313F6",
+        "SPDXRef-File--Microsoft.Data.Sqlite.dll-D58A533567A777C6C14684D6E23EB839AAA73540",
+        "SPDXRef-File--Halden.Core.dll-E1559D18BA022FC0834F4BE56BBC2D29D2688A6A",
+        "SPDXRef-File--ModelContextProtocol.dll-086F09BA10DE3775A42161893BF94757BE5CBABC",
+        "SPDXRef-File--SQLitePCLRaw.batteries-v2.dll-B2263C8EB45FAB55C7757FFCE23ECBF4ED0654AA",
+        "SPDXRef-File--Microsoft.IdentityModel.JsonWebTokens.dll-9F9AEF4CD4D87549969A20DDA0DE54F9C14CD20B",
+        "SPDXRef-File--runtimes-linux-musl-arm-native-libe-sqlite3.so-0AF0F037C82579CAC8F81FCBEC27AB0549526C09",
+        "SPDXRef-File--runtimes-linux-mips64-native-libe-sqlite3.so-345FF48531FBD1D8F40B19966A5A37C0C29795F4",
+        "SPDXRef-File--runtimes-linux-musl-riscv64-native-libe-sqlite3.so-6C97B0C6D35325D9BADD20425D8F957709D1EFA7",
+        "SPDXRef-File--SQLitePCLRaw.core.dll-324DEA9C2E1F3089E2D537AB9020A475D59B74BA",
+        "SPDXRef-File--Halden.Core.pdb-5EE299AD55895E810D9D892E5FF2043D4801C3D1",
+        "SPDXRef-File--Microsoft.Bcl.Cryptography.dll-99C17F42DDBCCE2D04325FF049DC5CBACDE76ED4",
+        "SPDXRef-File--Halden.McpServer.deps.json-E7D0A07CE5680ED1BC8E59B5DA0030FD3ADB5CD9",
+        "SPDXRef-File--System.Numerics.Tensors.dll-793DF54A7ED013319D05CF9B641C4ABA92296785"
+      ]
+    }
+  ],
+  "externalDocumentRefs": [],
+  "relationships": [
+    {
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-RootPackage",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B39C50DEBE0B95F2DB2E31ECF1F35B1F9E3D5867D3ED2090B67586DF5AB636C4",
+      "spdxElementId": "SPDXRef-Package-A68639319AAA3DCBB68DB79B04E951DC5854D16D17D0B9E023F804BBA98901B1"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B39C50DEBE0B95F2DB2E31ECF1F35B1F9E3D5867D3ED2090B67586DF5AB636C4",
+      "spdxElementId": "SPDXRef-Package-15D8426E6D3F3781A21C285AF832B0916D7C8CB372DE6CA74ED5D1C6DED3CD06"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-A68639319AAA3DCBB68DB79B04E951DC5854D16D17D0B9E023F804BBA98901B1",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-97CE8C793FB787EB512FDAC6BA6222D0CD511A0BA548D2016E1E679D4667B575",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-97CE8C793FB787EB512FDAC6BA6222D0CD511A0BA548D2016E1E679D4667B575",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-97CE8C793FB787EB512FDAC6BA6222D0CD511A0BA548D2016E1E679D4667B575",
+      "spdxElementId": "SPDXRef-Package-07A27C620AB207A1EAC9DDAAE5C76EDE0A1DEE0925DE849CCE94A716A0C3372D"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-07A27C620AB207A1EAC9DDAAE5C76EDE0A1DEE0925DE849CCE94A716A0C3372D",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-07A27C620AB207A1EAC9DDAAE5C76EDE0A1DEE0925DE849CCE94A716A0C3372D",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-E02C9816C9565189CF4C0A47594C1D3075E16779C8902D7D00887BA91B4EEA2B",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-E02C9816C9565189CF4C0A47594C1D3075E16779C8902D7D00887BA91B4EEA2B",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-E02C9816C9565189CF4C0A47594C1D3075E16779C8902D7D00887BA91B4EEA2B",
+      "spdxElementId": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-E02C9816C9565189CF4C0A47594C1D3075E16779C8902D7D00887BA91B4EEA2B",
+      "spdxElementId": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-15D8426E6D3F3781A21C285AF832B0916D7C8CB372DE6CA74ED5D1C6DED3CD06",
+      "spdxElementId": "SPDXRef-Package-A68639319AAA3DCBB68DB79B04E951DC5854D16D17D0B9E023F804BBA98901B1"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-1445916D59CDE56D3BFC79EABFEA040FB8A97826B755074AADDB0820DDDA346B",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-1445916D59CDE56D3BFC79EABFEA040FB8A97826B755074AADDB0820DDDA346B",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-1445916D59CDE56D3BFC79EABFEA040FB8A97826B755074AADDB0820DDDA346B",
+      "spdxElementId": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-1445916D59CDE56D3BFC79EABFEA040FB8A97826B755074AADDB0820DDDA346B",
+      "spdxElementId": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31",
+      "spdxElementId": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-4901AAD68C7CA5E1ECE0FBE20053494D4444BC1D7F467735A498581C6731BD1A",
+      "spdxElementId": "SPDXRef-Package-A68639319AAA3DCBB68DB79B04E951DC5854D16D17D0B9E023F804BBA98901B1"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-4901AAD68C7CA5E1ECE0FBE20053494D4444BC1D7F467735A498581C6731BD1A",
+      "spdxElementId": "SPDXRef-Package-15D8426E6D3F3781A21C285AF832B0916D7C8CB372DE6CA74ED5D1C6DED3CD06"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-4901AAD68C7CA5E1ECE0FBE20053494D4444BC1D7F467735A498581C6731BD1A",
+      "spdxElementId": "SPDXRef-Package-B39C50DEBE0B95F2DB2E31ECF1F35B1F9E3D5867D3ED2090B67586DF5AB636C4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A",
+      "spdxElementId": "SPDXRef-RootPackage"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B3780ED0FD4CEB443D126432E4EB12DCBBC58E792533D71AFFC400FC2561A57A",
+      "spdxElementId": "SPDXRef-Package-8AE59D8EC6161B8C8322D077F2B136D327B4733A8DAB838FB9101B87E61D848A"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B3780ED0FD4CEB443D126432E4EB12DCBBC58E792533D71AFFC400FC2561A57A",
+      "spdxElementId": "SPDXRef-Package-43D3846DC9CEBEE80C2FF9185CD8F3DCF5F511960556C0990FDCD301CD3684F4"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B3780ED0FD4CEB443D126432E4EB12DCBBC58E792533D71AFFC400FC2561A57A",
+      "spdxElementId": "SPDXRef-Package-BA954AB01069EA45AE6089B59A25574A59AD60BDE2F1D5935CD4B692F68C058E"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B3780ED0FD4CEB443D126432E4EB12DCBBC58E792533D71AFFC400FC2561A57A",
+      "spdxElementId": "SPDXRef-Package-52609B67DB73742629020ED33EC5764B3BB21C51D56C238FB5103FE853618E31"
+    },
+    {
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-B3780ED0FD4CEB443D126432E4EB12DCBBC58E792533D71AFFC400FC2561A57A",
+      "spdxElementId": "SPDXRef-Package-E02C9816C9565189CF4C0A47594C1D3075E16779C8902D7D00887BA91B4EEA2B"
+    }
+  ],
+  "spdxVersion": "SPDX-2.2",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "Halden.McpServer 1.0.0",
+  "documentNamespace": "https://halden.example/sbom/Halden.McpServer/1.0.0/feFSH4UwfEWgLAcEGPxaQA",
+  "creationInfo": {
+    "created": "2026-11-28T15:17:20Z",
+    "creators": [
+      "Organization: Halden Freight",
+      "Tool: Microsoft.SBOMTool-4.1.13"
+    ]
+  },
+  "documentDescribes": [
+    "SPDXRef-RootPackage"
+  ]
+}

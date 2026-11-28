@@ -1,0 +1,49 @@
+# Builds the MCP server and attaches signed provenance and an SBOM attestation to the build output.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write          # lets the attest action mint a short-lived signing identity
+      attestations: write      # stores the attestation
+      artifact-metadata: write # records the artifact's metadata
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+
+      - name: Publish
+        run: |
+          dotnet restore src/Halden.McpServer --locked-mode
+          dotnet publish src/Halden.McpServer -c Release --no-restore -o publish
+          tar -C publish -czf halden-mcpserver.tar.gz .
+
+      - name: Attest build provenance
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: halden-mcpserver.tar.gz
+
+      - name: Attest SBOM
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: halden-mcpserver.tar.gz
+          sbom-path: sbom/halden-mcpserver.cdx.json
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: halden-mcpserver
+          path: halden-mcpserver.tar.gz

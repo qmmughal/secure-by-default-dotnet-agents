@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <!-- Lets the pins below override vulnerable TRANSITIVE versions too. -->
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+  <!-- Versions verified on nuget.org, 28 Nov 2026. .NET 10 LTS line: keep Microsoft.* runtime-aligned packages on 10.x. -->
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.Extensions.AI" Version="10.11.1" />
+    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="10.11.1" />
+    <PackageVersion Include="Microsoft.Agents.AI" Version="1.28.0" />
+    <PackageVersion Include="ModelContextProtocol" Version="2.4.0" />
+    <PackageVersion Include="ModelContextProtocol.AspNetCore" Version="2.4.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Extensions.Compliance.Redaction" Version="10.11.1" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.SemanticKernel" Version="1.82.0" />
+    <PackageVersion Include="Azure.Identity" Version="1.21.0" />
+    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+  </ItemGroup>
+</Project>

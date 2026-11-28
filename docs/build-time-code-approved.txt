@@ -1,0 +1,4 @@
+# Packages that ship MSBuild logic able to run commands, load tasks or download files.
+# A new entry here needs a reviewer's name in the pull request. Both below are test-only.
+Microsoft.AspNetCore.Mvc.Testing  # UsingTask for the test host manifest
+xunit.v3.core.mtp-v2              # UsingTask for the test runner entry point

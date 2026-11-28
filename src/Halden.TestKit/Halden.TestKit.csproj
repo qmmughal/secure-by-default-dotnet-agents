@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.AI" />
+    <ProjectReference Include="..\Halden.Core\Halden.Core.csproj" />
+    <ProjectReference Include="..\Halden.Security\Halden.Security.csproj" />
+  </ItemGroup>
+</Project>

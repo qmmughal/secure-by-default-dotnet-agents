@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <!-- Razor-generated code trips a few analyzers that are about hand-written code. -->
+    <NoWarn>$(NoWarn);CA1812</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Halden.Core\Halden.Core.csproj" />
+    <ProjectReference Include="..\Halden.Security\Halden.Security.csproj" />
+  </ItemGroup>
+</Project>

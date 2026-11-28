@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Halden.Core\Halden.Core.csproj" />
+    <ProjectReference Include="..\Halden.Security\Halden.Security.csproj" />
+    <ProjectReference Include="..\Halden.TestKit\Halden.TestKit.csproj" />
+    <None Include="corpus\*.jsonl" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

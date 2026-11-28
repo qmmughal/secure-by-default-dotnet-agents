@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Halden.Compliance/Halden.Compliance.csproj" />
+    <Project Path="src/Halden.Core/Halden.Core.csproj" />
+    <Project Path="src/Halden.Identity/Halden.Identity.csproj" />
+    <Project Path="src/Halden.McpServer/Halden.McpServer.csproj" />
+    <Project Path="src/Halden.RedTeam/Halden.RedTeam.csproj" />
+    <Project Path="src/Halden.Security/Halden.Security.csproj" />
+    <Project Path="src/Halden.SemanticKernelFilters/Halden.SemanticKernelFilters.csproj" />
+    <Project Path="src/Halden.TestKit/Halden.TestKit.csproj" />
+    <Project Path="src/Halden.Web/Halden.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Halden.Chapter01.Tests/Halden.Chapter01.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter02.Tests/Halden.Chapter02.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter03.Tests/Halden.Chapter03.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter04.Tests/Halden.Chapter04.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter05.Tests/Halden.Chapter05.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter06.Tests/Halden.Chapter06.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter07.Tests/Halden.Chapter07.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter08.Tests/Halden.Chapter08.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter09.Tests/Halden.Chapter09.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter10.Tests/Halden.Chapter10.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter11.Tests/Halden.Chapter11.Tests.csproj" />
+    <Project Path="tests/Halden.Chapter12.Tests/Halden.Chapter12.Tests.csproj" />
+  </Folder>
+</Solution>

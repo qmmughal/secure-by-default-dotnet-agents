@@ -1,0 +1,8 @@
+@* [start:reply-unsafe] *@
+@* Anti-example. Never render model output as markup. *@
+<div class="reply">@((MarkupString)Reply)</div>
+@* [end:reply-unsafe] *@
+
+@code {
+    [Parameter, EditorRequired] public string Reply { get; set; } = "";
+}

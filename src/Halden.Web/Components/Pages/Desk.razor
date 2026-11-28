@@ -1,0 +1,19 @@
+@page "/desk"
+@attribute [Authorize]
+@* [start:desk-page] *@
+<h1>Shipment desk</h1>
+<AuthorizeView>
+    <Authorized>
+        <p>Signed in as @context.User.Identity?.Name.</p>
+        <ReplyView Reply="@_reply" />
+    </Authorized>
+    <NotAuthorized>
+        <p>Please sign in.</p>
+    </NotAuthorized>
+</AuthorizeView>
+@* [end:desk-page] *@
+
+@code {
+    // Pretend this came from the model. It may contain anything.
+    private readonly string _reply = "Your shipment is on its way. <img src=x onerror=alert(1)>";
+}

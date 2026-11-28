@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Halden.Compliance\Halden.Compliance.csproj" />
+  </ItemGroup>
+</Project>

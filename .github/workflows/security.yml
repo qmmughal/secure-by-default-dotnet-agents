@@ -1,0 +1,41 @@
+# The release gate. Runs on every pull request, on main, and nightly:
+# new vulnerabilities are published without any change to your code.
+name: security
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+
+      # Fails if packages.lock.json does not match what would be resolved today.
+      - name: Restore (locked mode)
+        run: dotnet restore SecureByDefault.slnx --locked-mode
+
+      # NuGetAudit already turns known-vulnerable packages into build errors.
+      # This step also prints the full list, including transitive packages, into the job log.
+      - name: List vulnerable packages
+        run: |
+          dotnet list SecureByDefault.slnx package --vulnerable --include-transitive 2>&1 | tee vulnerable.txt
+          if grep -q "has the following vulnerable packages" vulnerable.txt; then exit 1; fi
+
+      # Includes the red-team suite and the release gate (tests/Halden.Chapter12.Tests).
+      - name: Build and test
+        run: dotnet test --solution SecureByDefault.slnx --no-restore

@@ -1,0 +1,8 @@
+<Router AppAssembly="typeof(Program).Assembly">
+    <Found Context="routeData">
+        <AuthorizeRouteView RouteData="routeData">
+            <NotAuthorized><p>You are not signed in, or not allowed to see this page.</p></NotAuthorized>
+        </AuthorizeRouteView>
+    </Found>
+    <NotFound><p>Not found.</p></NotFound>
+</Router>
