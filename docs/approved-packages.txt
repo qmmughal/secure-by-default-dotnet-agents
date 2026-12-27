@@ -6,11 +6,12 @@ Microsoft.Extensions.AI.Abstractions 10.11.1  # model abstractions
 Microsoft.Agents.AI 1.28.0  # Microsoft Agent Framework
 ModelContextProtocol 2.4.0  # MCP client and server SDK
 ModelContextProtocol.AspNetCore 2.4.0  # MCP over HTTP
-Microsoft.AspNetCore.Authentication.JwtBearer 10.0.15  # access token validation
-Microsoft.AspNetCore.Mvc.Testing 10.0.15  # in-memory test host (test only)
-Microsoft.Data.Sqlite 10.0.15  # in-memory database for the SQL example
+Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16  # access token validation
+Microsoft.AspNetCore.Mvc.Testing 10.0.16  # in-memory test host (test only)
+Microsoft.Data.Sqlite 10.0.16  # in-memory database for the SQL example
 Microsoft.Extensions.Compliance.Redaction 10.11.1  # log redaction
-Microsoft.Extensions.DependencyInjection 10.0.15  # DI container for redaction setup
+Microsoft.Extensions.DependencyInjection 10.0.16  # DI container for redaction setup
 Microsoft.SemanticKernel 1.82.0  # Semantic Kernel filter example
 Azure.Identity 1.21.0  # managed identity example (compile and construct only)
+Microsoft.Bcl.Cryptography 10.0.16  # security pin for GHSA-jhxf-6qff-p2jg
 xunit.v3 4.0.3  # test framework (test only)
