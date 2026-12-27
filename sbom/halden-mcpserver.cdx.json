@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:127094de-186d-4065-9cf0-32ddc4c3d07b",
+  "serialNumber": "urn:uuid:2d2c6ca9-d8b1-4640-beb2-0d9a93e66fee",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-28T15:17:17Z",
+    "timestamp": "2026-12-27T09:19:14Z",
     "tools": {
       "components": [
         {
@@ -166,20 +166,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.15",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
-      "version": "10.0.15",
-      "description": "ASP.NET Core middleware that enables an application to receive an OpenID Connect bearer token.\n\nThis package was built from the source code at https://github.com/dotnet/dotnet/tree/8e0f8ed2312954727f8919d7d1c2f78b483b4ee7",
+      "version": "10.0.16",
+      "description": "ASP.NET Core middleware that enables an application to receive an OpenID Connect bearer token.\n\nThis package was built from the source code at https://github.com/dotnet/dotnet/tree/70751fcf866e05a69b085a8d9e233b5da81aef80",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "C1CBA66B087961C0C56290C2EDEF4890A27841BBDA44DEC68D744910A48FA186EC8642D0EAA816826ECFD1AF37529A7210B0F8BD50EBB4EF9F65F372642366DC"
+          "content": "1C3FF173DA1AFFA331D569B3FA084531A7032C5B22912F20B41D5482121EABF3D3FEA8157B50B5B845239EB3E5C675D7F8C037AD63187361CA3FAB7423C8991B"
         }
       ],
       "licenses": [
@@ -190,7 +190,7 @@
         }
       ],
       "copyright": "\u00A9 Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.15",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
       "externalReferences": [
         {
           "url": "https://asp.net/",
@@ -204,20 +204,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+      "bom-ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.Bcl.Cryptography",
-      "version": "10.0.2",
+      "version": "10.0.16",
       "description": "Provides support for some cryptographic primitives for .NET Framework and .NET Standard.",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ADB3FF92B45D5D7546D74432587D2B59AE7ED2A3F94686FC5590CA9E8F75D241E70DC987F577456C1B5D79D3B9A55565A40D72D8C5D6C77EB4CCB2CD2DCB49F9"
+          "content": "5063759FF00818EFD431826B74353F5808893118D250602D27E6B76E59ACFCF9306CF2C29F721F262B081A751BE68B4F9904C8BDF9934833E9245B54D0A35A8A"
         }
       ],
       "licenses": [
@@ -228,7 +228,7 @@
         }
       ],
       "copyright": "\u00A9 Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+      "purl": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
       "externalReferences": [
         {
           "url": "https://dot.net/",
@@ -242,20 +242,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "bom-ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.Data.Sqlite",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": "Microsoft.Data.Sqlite is a lightweight ADO.NET provider for SQLite.\n\nCommonly Used Types:\nMicrosoft.Data.Sqlite.SqliteCommand\nMicrosoft.Data.Sqlite.SqliteConnection\nMicrosoft.Data.Sqlite.SqliteConnectionStringBuilder\nMicrosoft.Data.Sqlite.SqliteDataReader\nMicrosoft.Data.Sqlite.SqliteException\nMicrosoft.Data.Sqlite.SqliteFactory\nMicrosoft.Data.Sqlite.SqliteParameter\nMicrosoft.Data.Sqlite.SqliteTransaction",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "4E3FB3C061CAC816ADE2A424B548CBFEC36015B36335A777680AFD04E312514C5B55FC7F0E1EC7A738DCA027343F1A0B7D79FC97ABF115AE5326B2A70FB841E0"
+          "content": "E41F5B106C6FC3ADB27B14018FEE9D8099FCF911A5E90A6FE55A6428408BF71392051E491DA1A4BF233D31EA808621B7666E80508B14F36E7171D62DC0536614"
         }
       ],
       "licenses": [
@@ -266,7 +266,7 @@
         }
       ],
       "copyright": "\u00A9 Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite@10.0.16",
       "externalReferences": [
         {
           "url": "https://docs.microsoft.com/dotnet/standard/data/sqlite/",
@@ -280,20 +280,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "bom-ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.Data.Sqlite.Core",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": "Microsoft.Data.Sqlite is a lightweight ADO.NET provider for SQLite. This package does not include a copy of the native SQLite library.\n\nCommonly Used Types:\nMicrosoft.Data.Sqlite.SqliteCommand\nMicrosoft.Data.Sqlite.SqliteConnection\nMicrosoft.Data.Sqlite.SqliteConnectionStringBuilder\nMicrosoft.Data.Sqlite.SqliteDataReader\nMicrosoft.Data.Sqlite.SqliteException\nMicrosoft.Data.Sqlite.SqliteFactory\nMicrosoft.Data.Sqlite.SqliteParameter\nMicrosoft.Data.Sqlite.SqliteTransaction",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "78691EA2D0824E8C7A5CB1B9B38D8AB6C721265C664C99CF3F396676F23CA1CF10E1BE1E2F8624BBC437F41B73434E3E7ADCDA5B7E186DDA95B132F9CB9CDB18"
+          "content": "C34A87E7E260C63380F338B737324B4F91506742C6F7E48D797FF24BD968AE2F20347CBC06B9A52ABB2B9F9B091C6B4E9EC813C0D92C030D5FDA49EEE2E327C6"
         }
       ],
       "licenses": [
@@ -304,7 +304,7 @@
         }
       ],
       "copyright": "\u00A9 Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.16",
       "externalReferences": [
         {
           "url": "https://docs.microsoft.com/dotnet/standard/data/sqlite/",
@@ -660,20 +660,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.15",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.Extensions.DependencyInjection",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": "Default implementation of dependency injection for Microsoft.Extensions.DependencyInjection.",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "92CA2B0F25E731A9EC65D9EF91D43BB554F7E79599BB98B84DB059FDD9B307D44C362E6FBEEF9FA4F6665A740F3A9C763590A9610EF658B29BA929E09A77B155"
+          "content": "78713F643D7FBCC0C2EFD789455CBD38F7E1D769631348BCFC13DB7763E22380E537123EDB7703E46A15CD307D87DBC764484ACC875F6AC5B9BDEBAFB4E6FCDF"
         }
       ],
       "licenses": [
@@ -684,7 +684,7 @@
         }
       ],
       "copyright": "\u00A9 Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.15",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16",
       "externalReferences": [
         {
           "url": "https://dot.net/",
@@ -736,20 +736,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
       "authors": [
         {
           "name": "Microsoft"
         }
       ],
       "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "description": "Abstractions for dependency injection.\n\nCommonly Used Types:\nMicrosoft.Extensions.DependencyInjection.IServiceCollection",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "FC18009E926A1994A152198DF35F5E3BADFC5E29C28927C085DEA6B04FD66B71E9D7C6E3FBD62957B3D0899457B54625116CBE7EE47C74A0860F1B93B661B54F"
+          "content": "308FC3CB41DB89FF19B95826C93D20A56AAAD92E06A58EBEB0964034F89FEFF0D8249122AFD4AB90C33CA523845FC38656CB195D738B19D124FEBC15ED3DE8DC"
         }
       ],
       "licenses": [
@@ -760,7 +760,7 @@
         }
       ],
       "copyright": "\u00A9 Microsoft Corporation. All rights reserved.",
-      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
       "externalReferences": [
         {
           "url": "https://dot.net/",
@@ -1420,20 +1420,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.14",
       "authors": [
         {
           "name": "Eric Sink"
         }
       ],
       "name": "SQLitePCLRaw.bundle_e_sqlite3",
-      "version": "2.1.13",
+      "version": "2.1.14",
       "description": "This \u0027batteries-included\u0027 bundle brings in SQLitePCLRaw.core and the necessary stuff for certain common use cases.  Call SQLitePCL.Batteries.Init().  Policy of this bundle: e_sqlite3 included",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "B1E7FAAAEDC7B8A76E5CE83BDCB3AFAAA68CD7C589F781D5C0285618C96C8055BFE16EF6B6AA4C86C3CF7559100A5D581C3AF17EE6237F266914C6450A105D8A"
+          "content": "8FF83D17C5DB7269CD6EB96527DC138F7F823F63E3C0A58501282DACEF029523D3DEA42B000C1B8635211DE7F7B388B82F86DA22B247E443DF6E7D6C471FCA1E"
         }
       ],
       "licenses": [
@@ -1444,7 +1444,7 @@
         }
       ],
       "copyright": "Copyright 2014-2024 SourceGear, LLC",
-      "purl": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.14",
       "externalReferences": [
         {
           "url": "https://github.com/ericsink/SQLitePCL.raw",
@@ -1454,20 +1454,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/SQLitePCLRaw.core@2.1.13",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.core@2.1.14",
       "authors": [
         {
           "name": "Eric Sink"
         }
       ],
       "name": "SQLitePCLRaw.core",
-      "version": "2.1.13",
+      "version": "2.1.14",
       "description": "SQLitePCL.raw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  This package does not provide an API which is friendly to app developers.  Rather, it provides an API which handles platform and configuration issues, upon which a friendlier API can be built.  In order to use this package, you will need to also add one of the SQLitePCLRaw.provider.* packages and call raw.SetProvider().  Convenience packages are named SQLitePCLRaw.bundle_*.",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "0CD8E19FB092ED60E7067ADC211FBA88A2D66602233318FFD579CF335DC8B9D146935223AB8D409BD7C14E26B22AEFF37C80524AD6EEBAFC807AB67C8D43F175"
+          "content": "BF142A52FF5C26BA857054F3B9FA11006DDEBA68ECC8EFC5115705952471A7F05FF03ED8ED34C2D9A162D203D025C71CB2D368E2C96248DF7F4C70870E0216BB"
         }
       ],
       "licenses": [
@@ -1478,7 +1478,7 @@
         }
       ],
       "copyright": "Copyright 2014-2024 SourceGear, LLC",
-      "purl": "pkg:nuget/SQLitePCLRaw.core@2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.core@2.1.14",
       "externalReferences": [
         {
           "url": "https://github.com/ericsink/SQLitePCL.raw",
@@ -1488,20 +1488,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
       "authors": [
         {
           "name": "Eric Sink"
         }
       ],
       "name": "SQLitePCLRaw.lib.e_sqlite3",
-      "version": "2.1.13",
+      "version": "2.1.14",
       "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "DAF6CF72B2F4D33D41C4029897DB8600F8435DD04F03E7FC74D34569159B8E58DB997EFE57EA6634B32D3DEF254E245D23393AE82B849BEA1BD3A8E89651123D"
+          "content": "EA821CDAD2DD3792458C7826E82B1AFCD6CA31FCB6534CB0C3454DE653BBBB92B474F0BC128E4CC0F8D92A91784072EB840169CBAEC2071D4BB9702B95080327"
         }
       ],
       "licenses": [
@@ -1512,7 +1512,7 @@
         }
       ],
       "copyright": "Copyright 2014-2024 SourceGear, LLC",
-      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
       "externalReferences": [
         {
           "url": "https://github.com/ericsink/SQLitePCL.raw",
@@ -1522,20 +1522,20 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "bom-ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.14",
       "authors": [
         {
           "name": "Eric Sink"
         }
       ],
       "name": "SQLitePCLRaw.provider.e_sqlite3",
-      "version": "2.1.13",
+      "version": "2.1.14",
       "description": "SQLitePCLRaw is a Portable Class Library (PCL) for low-level (raw) access to SQLite.  Packages named \u0027SQLitePCLRaw.provider.*\u0027 (like this one) are \u0027plugins\u0027 that allow SQLitePCLRaw.core to access the native SQLite library.  This provider does DllImport of \u0027e_sqlite3\u0027, the SQLite builds provided with SQLitePCLRaw.",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "C3D74C078D2045E30BCCEC5F083BAF8D48544EE488F78E374361F1AE9F125BFBC81A1EAA3FC4E390E4D9F69E7D987E74369CD033B177861A7C300076A72F4DA3"
+          "content": "104465773E527C2836BC97FFC9A1ECB6FB8648CF420F9AC7496AB7E1F9F7A320032CC227AE5439AB091E9A6CB60A9D1E106BE99766B0605B1F5A13D2ECFB4B94"
         }
       ],
       "licenses": [
@@ -1546,7 +1546,7 @@
         }
       ],
       "copyright": "Copyright 2014-2024 SourceGear, LLC",
-      "purl": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "purl": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.14",
       "externalReferences": [
         {
           "url": "https://github.com/ericsink/SQLitePCL.raw",
@@ -1647,10 +1647,10 @@
         "pkg:nuget/Google.Protobuf@3.30.2",
         "pkg:nuget/Microsoft.Agents.AI@1.28.0",
         "pkg:nuget/Microsoft.Agents.AI.Abstractions@1.28.0",
-        "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.15",
-        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
-        "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
-        "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+        "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+        "pkg:nuget/Microsoft.Data.Sqlite@10.0.16",
+        "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.16",
         "pkg:nuget/Microsoft.Extensions.AI@10.11.1",
         "pkg:nuget/Microsoft.Extensions.AI.Abstractions@10.11.1",
         "pkg:nuget/Microsoft.Extensions.AI.Evaluation@10.11.0",
@@ -1667,15 +1667,15 @@
         "pkg:nuget/ModelContextProtocol@2.4.0",
         "pkg:nuget/ModelContextProtocol.AspNetCore@2.4.0",
         "pkg:nuget/ModelContextProtocol.Core@2.4.0",
-        "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
-        "pkg:nuget/SQLitePCLRaw.core@2.1.13",
-        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
-        "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+        "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.14",
+        "pkg:nuget/SQLitePCLRaw.core@2.1.14",
+        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
+        "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.14",
         "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
         "pkg:nuget/System.Numerics.Tensors@10.0.13",
         "pkg:nuget/Halden.Core@1.0.0",
         "pkg:nuget/Halden.Security@1.0.0",
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.15"
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16"
       ]
     },
     {
@@ -1683,7 +1683,7 @@
       "dependsOn": [
         "pkg:nuget/Halden.Core@1.0.0",
         "pkg:nuget/Microsoft.Agents.AI@1.28.0",
-        "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+        "pkg:nuget/Microsoft.Data.Sqlite@10.0.16",
         "pkg:nuget/Microsoft.Extensions.AI@10.11.1",
         "pkg:nuget/Microsoft.Extensions.Compliance.Redaction@10.11.1"
       ]
@@ -1704,32 +1704,32 @@
         "pkg:nuget/Microsoft.Extensions.Compliance.Abstractions@10.11.1",
         "pkg:nuget/Microsoft.Extensions.VectorData.Abstractions@10.10.0",
         "pkg:nuget/Microsoft.ML.Tokenizers@2.0.0",
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15",
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
         "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@10.0.12",
         "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.13"
       ]
     },
     {
-      "ref": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.15",
+      "ref": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
       "dependsOn": [
         "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2"
       ]
     },
     {
-      "ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2"
+      "ref": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16"
     },
     {
-      "ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
+      "ref": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.16",
       "dependsOn": [
-        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+        "pkg:nuget/SQLitePCLRaw.core@2.1.14"
       ]
     },
     {
-      "ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.15",
+      "ref": "pkg:nuget/Microsoft.Data.Sqlite@10.0.16",
       "dependsOn": [
-        "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.15",
-        "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
-        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+        "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.16",
+        "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.14",
+        "pkg:nuget/SQLitePCLRaw.core@2.1.14"
       ]
     },
     {
@@ -1749,7 +1749,7 @@
         "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@10.0.13",
         "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.13",
         "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.13",
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15"
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16"
       ]
     },
     {
@@ -1761,7 +1761,7 @@
     {
       "ref": "pkg:nuget/Microsoft.Extensions.Compliance.Abstractions@10.11.1",
       "dependsOn": [
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15",
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
         "pkg:nuget/Microsoft.Extensions.ObjectPool@10.0.13"
       ]
     },
@@ -1796,12 +1796,12 @@
       "ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.13"
     },
     {
-      "ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15"
+      "ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16"
     },
     {
-      "ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.15",
+      "ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16",
       "dependsOn": [
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15"
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16"
       ]
     },
     {
@@ -1811,7 +1811,7 @@
       "ref": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.13",
       "dependsOn": [
         "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.13",
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15"
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16"
       ]
     },
     {
@@ -1822,7 +1822,7 @@
       "dependsOn": [
         "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.13",
         "pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.13",
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15",
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
         "pkg:nuget/Microsoft.Extensions.Options@10.0.13",
         "pkg:nuget/Microsoft.Extensions.Primitives@10.0.13"
       ]
@@ -1830,7 +1830,7 @@
     {
       "ref": "pkg:nuget/Microsoft.Extensions.Options@10.0.13",
       "dependsOn": [
-        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.15",
+        "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
         "pkg:nuget/Microsoft.Extensions.Primitives@10.0.13"
       ]
     },
@@ -1874,7 +1874,7 @@
     {
       "ref": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
       "dependsOn": [
-        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2",
+        "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
         "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2"
       ]
     },
@@ -1903,22 +1903,22 @@
       ]
     },
     {
-      "ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.13",
+      "ref": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.14",
       "dependsOn": [
-        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13",
-        "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13"
+        "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
+        "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.14"
       ]
     },
     {
-      "ref": "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+      "ref": "pkg:nuget/SQLitePCLRaw.core@2.1.14"
     },
     {
-      "ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.13"
+      "ref": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14"
     },
     {
-      "ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.13",
+      "ref": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.14",
       "dependsOn": [
-        "pkg:nuget/SQLitePCLRaw.core@2.1.13"
+        "pkg:nuget/SQLitePCLRaw.core@2.1.14"
       ]
     },
     {
